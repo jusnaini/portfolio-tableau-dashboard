@@ -1,0 +1,53 @@
+region,depot_name,late_band,delivery_count
+metro,Adelaide Central,1-3 Days Late,15
+metro,Adelaide Central,On Time,40
+metro,Brisbane Hub,4-7 Days Late,5
+metro,Brisbane Hub,On Time,45
+metro,Canberra Logistics,1-3 Days Late,10
+metro,Canberra Logistics,On Time,20
+metro,Hobart Terminal,1-3 Days Late,10
+metro,Hobart Terminal,4-7 Days Late,5
+metro,Hobart Terminal,On Time,30
+metro,Melbourne Central,1-3 Days Late,20
+metro,Melbourne Central,On Time,25
+metro,Perth Freight,1-3 Days Late,10
+metro,Perth Freight,4-7 Days Late,15
+metro,Perth Freight,On Time,35
+metro,Perth Freight,Over 7 Days Late,5
+metro,Sydney Metro,4-7 Days Late,15
+metro,Sydney Metro,On Time,30
+regional,Albury Wodonga,1-3 Days Late,30
+regional,Albury Wodonga,On Time,15
+regional,Bendigo Central,1-3 Days Late,15
+regional,Bendigo Central,4-7 Days Late,15
+regional,Bendigo Central,On Time,40
+regional,Cairns Far North,1-3 Days Late,5
+regional,Cairns Far North,4-7 Days Late,10
+regional,Cairns Far North,On Time,30
+regional,Cairns Far North,Over 7 Days Late,5
+regional,Darwin Depot,1-3 Days Late,10
+regional,Darwin Depot,4-7 Days Late,20
+regional,Darwin Depot,On Time,25
+regional,Geelong South West,On Time,30
+regional,Mackay North,1-3 Days Late,5
+regional,Mackay North,4-7 Days Late,5
+regional,Mackay North,On Time,30
+regional,Newcastle Regional,1-3 Days Late,35
+regional,Newcastle Regional,4-7 Days Late,10
+regional,Newcastle Regional,On Time,45
+regional,Townsville North,1-3 Days Late,5
+regional,Townsville North,On Time,60
+regional,Wollongong East,1-3 Days Late,15
+regional,Wollongong East,4-7 Days Late,5
+regional,Wollongong East,On Time,20
+remote,Alice Springs,1-3 Days Late,20
+remote,Alice Springs,On Time,20
+remote,Broome North West,1-3 Days Late,5
+remote,Broome North West,4-7 Days Late,10
+remote,Broome North West,On Time,35
+remote,Kalgoorlie West,1-3 Days Late,5
+remote,Kalgoorlie West,On Time,30
+remote,Mount Isa QLD,1-3 Days Late,10
+remote,Mount Isa QLD,4-7 Days Late,5
+remote,Mount Isa QLD,On Time,35
+remote,Mount Isa QLD,Over 7 Days Late,5

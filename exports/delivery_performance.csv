@@ -1,0 +1,1001 @@
+delivery_id,order_id,customer_id,depot_name,region,order_date,promised_date,actual_delivery_date,status,on_time_status,days_late,late_band,year_month
+DEL-0059,ORD-0059,CUST-0079,Kalgoorlie West,remote,2026-03-01,2026-03-08,2026-03-04,In Transit,On Time,0,On Time,2026-03
+DEL-0059,ORD-0059,CUST-0079,Kalgoorlie West,remote,2026-03-01,2026-03-08,2026-03-04,In Transit,On Time,0,On Time,2026-03
+DEL-0059,ORD-0059,CUST-0079,Kalgoorlie West,remote,2026-03-01,2026-03-08,2026-03-04,In Transit,On Time,0,On Time,2026-03
+DEL-0059,ORD-0059,CUST-0079,Kalgoorlie West,remote,2026-03-01,2026-03-08,2026-03-04,In Transit,On Time,0,On Time,2026-03
+DEL-0059,ORD-0059,CUST-0079,Kalgoorlie West,remote,2026-03-01,2026-03-08,2026-03-04,In Transit,On Time,0,On Time,2026-03
+DEL-0076,ORD-0076,CUST-0069,Cairns Far North,regional,2026-03-03,2026-03-07,2026-03-05,Delivered - Late,On Time,0,On Time,2026-03
+DEL-0076,ORD-0076,CUST-0069,Cairns Far North,regional,2026-03-03,2026-03-07,2026-03-05,Delivered - Late,On Time,0,On Time,2026-03
+DEL-0076,ORD-0076,CUST-0069,Cairns Far North,regional,2026-03-03,2026-03-07,2026-03-05,Delivered - Late,On Time,0,On Time,2026-03
+DEL-0076,ORD-0076,CUST-0069,Cairns Far North,regional,2026-03-03,2026-03-07,2026-03-05,Delivered - Late,On Time,0,On Time,2026-03
+DEL-0076,ORD-0076,CUST-0069,Cairns Far North,regional,2026-03-03,2026-03-07,2026-03-05,Delivered - Late,On Time,0,On Time,2026-03
+DEL-0035,ORD-0035,CUST-0009,Cairns Far North,regional,2026-03-03,2026-03-09,2026-03-06,In Transit,On Time,0,On Time,2026-03
+DEL-0035,ORD-0035,CUST-0009,Cairns Far North,regional,2026-03-03,2026-03-09,2026-03-06,In Transit,On Time,0,On Time,2026-03
+DEL-0035,ORD-0035,CUST-0009,Cairns Far North,regional,2026-03-03,2026-03-09,2026-03-06,In Transit,On Time,0,On Time,2026-03
+DEL-0035,ORD-0035,CUST-0009,Cairns Far North,regional,2026-03-03,2026-03-09,2026-03-06,In Transit,On Time,0,On Time,2026-03
+DEL-0035,ORD-0035,CUST-0009,Cairns Far North,regional,2026-03-03,2026-03-09,2026-03-06,In Transit,On Time,0,On Time,2026-03
+DEL-0169,ORD-0169,CUST-0063,Adelaide Central,metro,2026-03-03,2026-03-09,2026-03-07,Delivered,On Time,0,On Time,2026-03
+DEL-0169,ORD-0169,CUST-0063,Adelaide Central,metro,2026-03-03,2026-03-09,2026-03-07,Delivered,On Time,0,On Time,2026-03
+DEL-0197,ORD-0197,CUST-0038,Townsville North,regional,2026-03-03,2026-03-12,2026-03-07,In Transit,On Time,0,On Time,2026-03
+DEL-0169,ORD-0169,CUST-0063,Adelaide Central,metro,2026-03-03,2026-03-09,2026-03-07,Delivered,On Time,0,On Time,2026-03
+DEL-0197,ORD-0197,CUST-0038,Townsville North,regional,2026-03-03,2026-03-12,2026-03-07,In Transit,On Time,0,On Time,2026-03
+DEL-0169,ORD-0169,CUST-0063,Adelaide Central,metro,2026-03-03,2026-03-09,2026-03-07,Delivered,On Time,0,On Time,2026-03
+DEL-0197,ORD-0197,CUST-0038,Townsville North,regional,2026-03-03,2026-03-12,2026-03-07,In Transit,On Time,0,On Time,2026-03
+DEL-0169,ORD-0169,CUST-0063,Adelaide Central,metro,2026-03-03,2026-03-09,2026-03-07,Delivered,On Time,0,On Time,2026-03
+DEL-0197,ORD-0197,CUST-0038,Townsville North,regional,2026-03-03,2026-03-12,2026-03-07,In Transit,On Time,0,On Time,2026-03
+DEL-0197,ORD-0197,CUST-0038,Townsville North,regional,2026-03-03,2026-03-12,2026-03-07,In Transit,On Time,0,On Time,2026-03
+DEL-0025,ORD-0025,CUST-0021,Bendigo Central,regional,2026-03-01,2026-03-08,2026-03-08,Delivered,On Time,0,On Time,2026-03
+DEL-0106,ORD-0106,CUST-0056,Mackay North,regional,2026-03-03,2026-03-12,2026-03-08,Delivered,On Time,0,On Time,2026-03
+DEL-0025,ORD-0025,CUST-0021,Bendigo Central,regional,2026-03-01,2026-03-08,2026-03-08,Delivered,On Time,0,On Time,2026-03
+DEL-0025,ORD-0025,CUST-0021,Bendigo Central,regional,2026-03-01,2026-03-08,2026-03-08,Delivered,On Time,0,On Time,2026-03
+DEL-0074,ORD-0074,CUST-0030,Darwin Depot,regional,2026-03-03,2026-03-09,2026-03-08,Delivered - Late,On Time,0,On Time,2026-03
+DEL-0074,ORD-0074,CUST-0030,Darwin Depot,regional,2026-03-03,2026-03-09,2026-03-08,Delivered - Late,On Time,0,On Time,2026-03
+DEL-0025,ORD-0025,CUST-0021,Bendigo Central,regional,2026-03-01,2026-03-08,2026-03-08,Delivered,On Time,0,On Time,2026-03
+DEL-0074,ORD-0074,CUST-0030,Darwin Depot,regional,2026-03-03,2026-03-09,2026-03-08,Delivered - Late,On Time,0,On Time,2026-03
+DEL-0106,ORD-0106,CUST-0056,Mackay North,regional,2026-03-03,2026-03-12,2026-03-08,Delivered,On Time,0,On Time,2026-03
+DEL-0106,ORD-0106,CUST-0056,Mackay North,regional,2026-03-03,2026-03-12,2026-03-08,Delivered,On Time,0,On Time,2026-03
+DEL-0074,ORD-0074,CUST-0030,Darwin Depot,regional,2026-03-03,2026-03-09,2026-03-08,Delivered - Late,On Time,0,On Time,2026-03
+DEL-0074,ORD-0074,CUST-0030,Darwin Depot,regional,2026-03-03,2026-03-09,2026-03-08,Delivered - Late,On Time,0,On Time,2026-03
+DEL-0106,ORD-0106,CUST-0056,Mackay North,regional,2026-03-03,2026-03-12,2026-03-08,Delivered,On Time,0,On Time,2026-03
+DEL-0025,ORD-0025,CUST-0021,Bendigo Central,regional,2026-03-01,2026-03-08,2026-03-08,Delivered,On Time,0,On Time,2026-03
+DEL-0106,ORD-0106,CUST-0056,Mackay North,regional,2026-03-03,2026-03-12,2026-03-08,Delivered,On Time,0,On Time,2026-03
+DEL-0041,ORD-0041,CUST-0083,Adelaide Central,metro,2026-03-06,2026-03-15,2026-03-09,Delivered - Late,On Time,0,On Time,2026-03
+DEL-0188,ORD-0188,CUST-0039,Sydney Metro,metro,2026-03-05,2026-03-13,2026-03-09,In Transit,On Time,0,On Time,2026-03
+DEL-0041,ORD-0041,CUST-0083,Adelaide Central,metro,2026-03-06,2026-03-15,2026-03-09,Delivered - Late,On Time,0,On Time,2026-03
+DEL-0188,ORD-0188,CUST-0039,Sydney Metro,metro,2026-03-05,2026-03-13,2026-03-09,In Transit,On Time,0,On Time,2026-03
+DEL-0041,ORD-0041,CUST-0083,Adelaide Central,metro,2026-03-06,2026-03-15,2026-03-09,Delivered - Late,On Time,0,On Time,2026-03
+DEL-0188,ORD-0188,CUST-0039,Sydney Metro,metro,2026-03-05,2026-03-13,2026-03-09,In Transit,On Time,0,On Time,2026-03
+DEL-0188,ORD-0188,CUST-0039,Sydney Metro,metro,2026-03-05,2026-03-13,2026-03-09,In Transit,On Time,0,On Time,2026-03
+DEL-0188,ORD-0188,CUST-0039,Sydney Metro,metro,2026-03-05,2026-03-13,2026-03-09,In Transit,On Time,0,On Time,2026-03
+DEL-0041,ORD-0041,CUST-0083,Adelaide Central,metro,2026-03-06,2026-03-15,2026-03-09,Delivered - Late,On Time,0,On Time,2026-03
+DEL-0041,ORD-0041,CUST-0083,Adelaide Central,metro,2026-03-06,2026-03-15,2026-03-09,Delivered - Late,On Time,0,On Time,2026-03
+DEL-0101,ORD-0101,CUST-0020,Canberra Logistics,metro,2026-03-07,2026-03-16,2026-03-10,Delivered - Late,On Time,0,On Time,2026-03
+DEL-0158,ORD-0158,CUST-0078,Newcastle Regional,regional,2026-03-03,2026-03-07,2026-03-10,Delivered,Late,3,1-3 Days Late,2026-03
+DEL-0158,ORD-0158,CUST-0078,Newcastle Regional,regional,2026-03-03,2026-03-07,2026-03-10,Delivered,Late,3,1-3 Days Late,2026-03
+DEL-0158,ORD-0158,CUST-0078,Newcastle Regional,regional,2026-03-03,2026-03-07,2026-03-10,Delivered,Late,3,1-3 Days Late,2026-03
+DEL-0101,ORD-0101,CUST-0020,Canberra Logistics,metro,2026-03-07,2026-03-16,2026-03-10,Delivered - Late,On Time,0,On Time,2026-03
+DEL-0101,ORD-0101,CUST-0020,Canberra Logistics,metro,2026-03-07,2026-03-16,2026-03-10,Delivered - Late,On Time,0,On Time,2026-03
+DEL-0001,ORD-0001,CUST-0082,Adelaide Central,metro,2026-03-03,2026-03-10,2026-03-10,In Transit,On Time,0,On Time,2026-03
+DEL-0158,ORD-0158,CUST-0078,Newcastle Regional,regional,2026-03-03,2026-03-07,2026-03-10,Delivered,Late,3,1-3 Days Late,2026-03
+DEL-0101,ORD-0101,CUST-0020,Canberra Logistics,metro,2026-03-07,2026-03-16,2026-03-10,Delivered - Late,On Time,0,On Time,2026-03
+DEL-0001,ORD-0001,CUST-0082,Adelaide Central,metro,2026-03-03,2026-03-10,2026-03-10,In Transit,On Time,0,On Time,2026-03
+DEL-0001,ORD-0001,CUST-0082,Adelaide Central,metro,2026-03-03,2026-03-10,2026-03-10,In Transit,On Time,0,On Time,2026-03
+DEL-0101,ORD-0101,CUST-0020,Canberra Logistics,metro,2026-03-07,2026-03-16,2026-03-10,Delivered - Late,On Time,0,On Time,2026-03
+DEL-0001,ORD-0001,CUST-0082,Adelaide Central,metro,2026-03-03,2026-03-10,2026-03-10,In Transit,On Time,0,On Time,2026-03
+DEL-0001,ORD-0001,CUST-0082,Adelaide Central,metro,2026-03-03,2026-03-10,2026-03-10,In Transit,On Time,0,On Time,2026-03
+DEL-0158,ORD-0158,CUST-0078,Newcastle Regional,regional,2026-03-03,2026-03-07,2026-03-10,Delivered,Late,3,1-3 Days Late,2026-03
+DEL-0051,ORD-0051,CUST-0011,Hobart Terminal,metro,2026-03-07,2026-03-11,2026-03-11,Delivered,On Time,0,On Time,2026-03
+DEL-0079,ORD-0079,CUST-0025,Newcastle Regional,regional,2026-03-05,2026-03-14,2026-03-11,Delivered - Late,On Time,0,On Time,2026-03
+DEL-0051,ORD-0051,CUST-0011,Hobart Terminal,metro,2026-03-07,2026-03-11,2026-03-11,Delivered,On Time,0,On Time,2026-03
+DEL-0079,ORD-0079,CUST-0025,Newcastle Regional,regional,2026-03-05,2026-03-14,2026-03-11,Delivered - Late,On Time,0,On Time,2026-03
+DEL-0051,ORD-0051,CUST-0011,Hobart Terminal,metro,2026-03-07,2026-03-11,2026-03-11,Delivered,On Time,0,On Time,2026-03
+DEL-0079,ORD-0079,CUST-0025,Newcastle Regional,regional,2026-03-05,2026-03-14,2026-03-11,Delivered - Late,On Time,0,On Time,2026-03
+DEL-0079,ORD-0079,CUST-0025,Newcastle Regional,regional,2026-03-05,2026-03-14,2026-03-11,Delivered - Late,On Time,0,On Time,2026-03
+DEL-0051,ORD-0051,CUST-0011,Hobart Terminal,metro,2026-03-07,2026-03-11,2026-03-11,Delivered,On Time,0,On Time,2026-03
+DEL-0079,ORD-0079,CUST-0025,Newcastle Regional,regional,2026-03-05,2026-03-14,2026-03-11,Delivered - Late,On Time,0,On Time,2026-03
+DEL-0051,ORD-0051,CUST-0011,Hobart Terminal,metro,2026-03-07,2026-03-11,2026-03-11,Delivered,On Time,0,On Time,2026-03
+DEL-0145,ORD-0145,CUST-0073,Townsville North,regional,2026-03-09,2026-03-15,2026-03-12,In Transit,On Time,0,On Time,2026-03
+DEL-0145,ORD-0145,CUST-0073,Townsville North,regional,2026-03-09,2026-03-15,2026-03-12,In Transit,On Time,0,On Time,2026-03
+DEL-0122,ORD-0122,CUST-0085,Geelong South West,regional,2026-03-07,2026-03-15,2026-03-12,Delivered,On Time,0,On Time,2026-03
+DEL-0122,ORD-0122,CUST-0085,Geelong South West,regional,2026-03-07,2026-03-15,2026-03-12,Delivered,On Time,0,On Time,2026-03
+DEL-0122,ORD-0122,CUST-0085,Geelong South West,regional,2026-03-07,2026-03-15,2026-03-12,Delivered,On Time,0,On Time,2026-03
+DEL-0145,ORD-0145,CUST-0073,Townsville North,regional,2026-03-09,2026-03-15,2026-03-12,In Transit,On Time,0,On Time,2026-03
+DEL-0145,ORD-0145,CUST-0073,Townsville North,regional,2026-03-09,2026-03-15,2026-03-12,In Transit,On Time,0,On Time,2026-03
+DEL-0122,ORD-0122,CUST-0085,Geelong South West,regional,2026-03-07,2026-03-15,2026-03-12,Delivered,On Time,0,On Time,2026-03
+DEL-0122,ORD-0122,CUST-0085,Geelong South West,regional,2026-03-07,2026-03-15,2026-03-12,Delivered,On Time,0,On Time,2026-03
+DEL-0145,ORD-0145,CUST-0073,Townsville North,regional,2026-03-09,2026-03-15,2026-03-12,In Transit,On Time,0,On Time,2026-03
+DEL-0039,ORD-0039,CUST-0053,Canberra Logistics,metro,2026-03-10,2026-03-14,2026-03-13,Delivered,On Time,0,On Time,2026-03
+DEL-0039,ORD-0039,CUST-0053,Canberra Logistics,metro,2026-03-10,2026-03-14,2026-03-13,Delivered,On Time,0,On Time,2026-03
+DEL-0045,ORD-0045,CUST-0070,Sydney Metro,metro,2026-03-10,2026-03-16,2026-03-13,Delivered,On Time,0,On Time,2026-03
+DEL-0045,ORD-0045,CUST-0070,Sydney Metro,metro,2026-03-10,2026-03-16,2026-03-13,Delivered,On Time,0,On Time,2026-03
+DEL-0045,ORD-0045,CUST-0070,Sydney Metro,metro,2026-03-10,2026-03-16,2026-03-13,Delivered,On Time,0,On Time,2026-03
+DEL-0039,ORD-0039,CUST-0053,Canberra Logistics,metro,2026-03-10,2026-03-14,2026-03-13,Delivered,On Time,0,On Time,2026-03
+DEL-0166,ORD-0166,CUST-0060,Albury Wodonga,regional,2026-03-06,2026-03-12,2026-03-13,Delivered - Late,Late,1,1-3 Days Late,2026-03
+DEL-0166,ORD-0166,CUST-0060,Albury Wodonga,regional,2026-03-06,2026-03-12,2026-03-13,Delivered - Late,Late,1,1-3 Days Late,2026-03
+DEL-0045,ORD-0045,CUST-0070,Sydney Metro,metro,2026-03-10,2026-03-16,2026-03-13,Delivered,On Time,0,On Time,2026-03
+DEL-0166,ORD-0166,CUST-0060,Albury Wodonga,regional,2026-03-06,2026-03-12,2026-03-13,Delivered - Late,Late,1,1-3 Days Late,2026-03
+DEL-0166,ORD-0166,CUST-0060,Albury Wodonga,regional,2026-03-06,2026-03-12,2026-03-13,Delivered - Late,Late,1,1-3 Days Late,2026-03
+DEL-0039,ORD-0039,CUST-0053,Canberra Logistics,metro,2026-03-10,2026-03-14,2026-03-13,Delivered,On Time,0,On Time,2026-03
+DEL-0166,ORD-0166,CUST-0060,Albury Wodonga,regional,2026-03-06,2026-03-12,2026-03-13,Delivered - Late,Late,1,1-3 Days Late,2026-03
+DEL-0045,ORD-0045,CUST-0070,Sydney Metro,metro,2026-03-10,2026-03-16,2026-03-13,Delivered,On Time,0,On Time,2026-03
+DEL-0039,ORD-0039,CUST-0053,Canberra Logistics,metro,2026-03-10,2026-03-14,2026-03-13,Delivered,On Time,0,On Time,2026-03
+DEL-0157,ORD-0157,CUST-0064,Bendigo Central,regional,2026-03-08,2026-03-11,2026-03-14,Delivered,Late,3,1-3 Days Late,2026-03
+DEL-0157,ORD-0157,CUST-0064,Bendigo Central,regional,2026-03-08,2026-03-11,2026-03-14,Delivered,Late,3,1-3 Days Late,2026-03
+DEL-0120,ORD-0120,CUST-0081,Darwin Depot,regional,2026-03-10,2026-03-17,2026-03-14,Delivered - Late,On Time,0,On Time,2026-03
+DEL-0120,ORD-0120,CUST-0081,Darwin Depot,regional,2026-03-10,2026-03-17,2026-03-14,Delivered - Late,On Time,0,On Time,2026-03
+DEL-0077,ORD-0077,CUST-0034,Melbourne Central,metro,2026-03-11,2026-03-20,2026-03-14,Delivered,On Time,0,On Time,2026-03
+DEL-0077,ORD-0077,CUST-0034,Melbourne Central,metro,2026-03-11,2026-03-20,2026-03-14,Delivered,On Time,0,On Time,2026-03
+DEL-0077,ORD-0077,CUST-0034,Melbourne Central,metro,2026-03-11,2026-03-20,2026-03-14,Delivered,On Time,0,On Time,2026-03
+DEL-0157,ORD-0157,CUST-0064,Bendigo Central,regional,2026-03-08,2026-03-11,2026-03-14,Delivered,Late,3,1-3 Days Late,2026-03
+DEL-0157,ORD-0157,CUST-0064,Bendigo Central,regional,2026-03-08,2026-03-11,2026-03-14,Delivered,Late,3,1-3 Days Late,2026-03
+DEL-0120,ORD-0120,CUST-0081,Darwin Depot,regional,2026-03-10,2026-03-17,2026-03-14,Delivered - Late,On Time,0,On Time,2026-03
+DEL-0077,ORD-0077,CUST-0034,Melbourne Central,metro,2026-03-11,2026-03-20,2026-03-14,Delivered,On Time,0,On Time,2026-03
+DEL-0077,ORD-0077,CUST-0034,Melbourne Central,metro,2026-03-11,2026-03-20,2026-03-14,Delivered,On Time,0,On Time,2026-03
+DEL-0157,ORD-0157,CUST-0064,Bendigo Central,regional,2026-03-08,2026-03-11,2026-03-14,Delivered,Late,3,1-3 Days Late,2026-03
+DEL-0120,ORD-0120,CUST-0081,Darwin Depot,regional,2026-03-10,2026-03-17,2026-03-14,Delivered - Late,On Time,0,On Time,2026-03
+DEL-0120,ORD-0120,CUST-0081,Darwin Depot,regional,2026-03-10,2026-03-17,2026-03-14,Delivered - Late,On Time,0,On Time,2026-03
+DEL-0102,ORD-0102,CUST-0060,Albury Wodonga,regional,2026-03-07,2026-03-13,2026-03-15,Delivered - Late,Late,2,1-3 Days Late,2026-03
+DEL-0102,ORD-0102,CUST-0060,Albury Wodonga,regional,2026-03-07,2026-03-13,2026-03-15,Delivered - Late,Late,2,1-3 Days Late,2026-03
+DEL-0102,ORD-0102,CUST-0060,Albury Wodonga,regional,2026-03-07,2026-03-13,2026-03-15,Delivered - Late,Late,2,1-3 Days Late,2026-03
+DEL-0168,ORD-0168,CUST-0035,Alice Springs,remote,2026-03-13,2026-03-20,2026-03-15,In Transit,On Time,0,On Time,2026-03
+DEL-0102,ORD-0102,CUST-0060,Albury Wodonga,regional,2026-03-07,2026-03-13,2026-03-15,Delivered - Late,Late,2,1-3 Days Late,2026-03
+DEL-0168,ORD-0168,CUST-0035,Alice Springs,remote,2026-03-13,2026-03-20,2026-03-15,In Transit,On Time,0,On Time,2026-03
+DEL-0168,ORD-0168,CUST-0035,Alice Springs,remote,2026-03-13,2026-03-20,2026-03-15,In Transit,On Time,0,On Time,2026-03
+DEL-0168,ORD-0168,CUST-0035,Alice Springs,remote,2026-03-13,2026-03-20,2026-03-15,In Transit,On Time,0,On Time,2026-03
+DEL-0102,ORD-0102,CUST-0060,Albury Wodonga,regional,2026-03-07,2026-03-13,2026-03-15,Delivered - Late,Late,2,1-3 Days Late,2026-03
+DEL-0168,ORD-0168,CUST-0035,Alice Springs,remote,2026-03-13,2026-03-20,2026-03-15,In Transit,On Time,0,On Time,2026-03
+DEL-0159,ORD-0159,CUST-0074,Broome North West,remote,2026-03-03,2026-03-10,2026-03-16,Delivered,Late,6,4-7 Days Late,2026-03
+DEL-0159,ORD-0159,CUST-0074,Broome North West,remote,2026-03-03,2026-03-10,2026-03-16,Delivered,Late,6,4-7 Days Late,2026-03
+DEL-0159,ORD-0159,CUST-0074,Broome North West,remote,2026-03-03,2026-03-10,2026-03-16,Delivered,Late,6,4-7 Days Late,2026-03
+DEL-0159,ORD-0159,CUST-0074,Broome North West,remote,2026-03-03,2026-03-10,2026-03-16,Delivered,Late,6,4-7 Days Late,2026-03
+DEL-0159,ORD-0159,CUST-0074,Broome North West,remote,2026-03-03,2026-03-10,2026-03-16,Delivered,Late,6,4-7 Days Late,2026-03
+DEL-0094,ORD-0094,CUST-0016,Bendigo Central,regional,2026-03-13,2026-03-23,2026-03-17,Delivered,On Time,0,On Time,2026-03
+DEL-0152,ORD-0152,CUST-0037,Bendigo Central,regional,2026-03-07,2026-03-13,2026-03-17,In Transit,Late,4,4-7 Days Late,2026-03
+DEL-0144,ORD-0144,CUST-0052,Mackay North,regional,2026-03-08,2026-03-11,2026-03-17,Delivered,Late,6,4-7 Days Late,2026-03
+DEL-0152,ORD-0152,CUST-0037,Bendigo Central,regional,2026-03-07,2026-03-13,2026-03-17,In Transit,Late,4,4-7 Days Late,2026-03
+DEL-0144,ORD-0144,CUST-0052,Mackay North,regional,2026-03-08,2026-03-11,2026-03-17,Delivered,Late,6,4-7 Days Late,2026-03
+DEL-0183,ORD-0183,CUST-0053,Perth Freight,metro,2026-03-08,2026-03-18,2026-03-17,Delivered,On Time,0,On Time,2026-03
+DEL-0152,ORD-0152,CUST-0037,Bendigo Central,regional,2026-03-07,2026-03-13,2026-03-17,In Transit,Late,4,4-7 Days Late,2026-03
+DEL-0144,ORD-0144,CUST-0052,Mackay North,regional,2026-03-08,2026-03-11,2026-03-17,Delivered,Late,6,4-7 Days Late,2026-03
+DEL-0183,ORD-0183,CUST-0053,Perth Freight,metro,2026-03-08,2026-03-18,2026-03-17,Delivered,On Time,0,On Time,2026-03
+DEL-0057,ORD-0057,CUST-0065,Newcastle Regional,regional,2026-03-13,2026-03-21,2026-03-17,Delivered,On Time,0,On Time,2026-03
+DEL-0152,ORD-0152,CUST-0037,Bendigo Central,regional,2026-03-07,2026-03-13,2026-03-17,In Transit,Late,4,4-7 Days Late,2026-03
+DEL-0057,ORD-0057,CUST-0065,Newcastle Regional,regional,2026-03-13,2026-03-21,2026-03-17,Delivered,On Time,0,On Time,2026-03
+DEL-0057,ORD-0057,CUST-0065,Newcastle Regional,regional,2026-03-13,2026-03-21,2026-03-17,Delivered,On Time,0,On Time,2026-03
+DEL-0060,ORD-0060,CUST-0018,Newcastle Regional,regional,2026-03-12,2026-03-16,2026-03-17,Delivered,Late,1,1-3 Days Late,2026-03
+DEL-0144,ORD-0144,CUST-0052,Mackay North,regional,2026-03-08,2026-03-11,2026-03-17,Delivered,Late,6,4-7 Days Late,2026-03
+DEL-0060,ORD-0060,CUST-0018,Newcastle Regional,regional,2026-03-12,2026-03-16,2026-03-17,Delivered,Late,1,1-3 Days Late,2026-03
+DEL-0144,ORD-0144,CUST-0052,Mackay North,regional,2026-03-08,2026-03-11,2026-03-17,Delivered,Late,6,4-7 Days Late,2026-03
+DEL-0060,ORD-0060,CUST-0018,Newcastle Regional,regional,2026-03-12,2026-03-16,2026-03-17,Delivered,Late,1,1-3 Days Late,2026-03
+DEL-0094,ORD-0094,CUST-0016,Bendigo Central,regional,2026-03-13,2026-03-23,2026-03-17,Delivered,On Time,0,On Time,2026-03
+DEL-0094,ORD-0094,CUST-0016,Bendigo Central,regional,2026-03-13,2026-03-23,2026-03-17,Delivered,On Time,0,On Time,2026-03
+DEL-0057,ORD-0057,CUST-0065,Newcastle Regional,regional,2026-03-13,2026-03-21,2026-03-17,Delivered,On Time,0,On Time,2026-03
+DEL-0094,ORD-0094,CUST-0016,Bendigo Central,regional,2026-03-13,2026-03-23,2026-03-17,Delivered,On Time,0,On Time,2026-03
+DEL-0152,ORD-0152,CUST-0037,Bendigo Central,regional,2026-03-07,2026-03-13,2026-03-17,In Transit,Late,4,4-7 Days Late,2026-03
+DEL-0183,ORD-0183,CUST-0053,Perth Freight,metro,2026-03-08,2026-03-18,2026-03-17,Delivered,On Time,0,On Time,2026-03
+DEL-0060,ORD-0060,CUST-0018,Newcastle Regional,regional,2026-03-12,2026-03-16,2026-03-17,Delivered,Late,1,1-3 Days Late,2026-03
+DEL-0183,ORD-0183,CUST-0053,Perth Freight,metro,2026-03-08,2026-03-18,2026-03-17,Delivered,On Time,0,On Time,2026-03
+DEL-0060,ORD-0060,CUST-0018,Newcastle Regional,regional,2026-03-12,2026-03-16,2026-03-17,Delivered,Late,1,1-3 Days Late,2026-03
+DEL-0057,ORD-0057,CUST-0065,Newcastle Regional,regional,2026-03-13,2026-03-21,2026-03-17,Delivered,On Time,0,On Time,2026-03
+DEL-0183,ORD-0183,CUST-0053,Perth Freight,metro,2026-03-08,2026-03-18,2026-03-17,Delivered,On Time,0,On Time,2026-03
+DEL-0094,ORD-0094,CUST-0016,Bendigo Central,regional,2026-03-13,2026-03-23,2026-03-17,Delivered,On Time,0,On Time,2026-03
+DEL-0171,ORD-0171,CUST-0015,Bendigo Central,regional,2026-03-12,2026-03-17,2026-03-18,Delivered - Late,Late,1,1-3 Days Late,2026-03
+DEL-0171,ORD-0171,CUST-0015,Bendigo Central,regional,2026-03-12,2026-03-17,2026-03-18,Delivered - Late,Late,1,1-3 Days Late,2026-03
+DEL-0031,ORD-0031,CUST-0069,Perth Freight,metro,2026-03-13,2026-03-23,2026-03-18,In Transit,On Time,0,On Time,2026-03
+DEL-0100,ORD-0100,CUST-0070,Brisbane Hub,metro,2026-03-14,2026-03-19,2026-03-18,In Transit,On Time,0,On Time,2026-03
+DEL-0067,ORD-0067,CUST-0019,Albury Wodonga,regional,2026-03-13,2026-03-16,2026-03-18,In Transit,Late,2,1-3 Days Late,2026-03
+DEL-0100,ORD-0100,CUST-0070,Brisbane Hub,metro,2026-03-14,2026-03-19,2026-03-18,In Transit,On Time,0,On Time,2026-03
+DEL-0067,ORD-0067,CUST-0019,Albury Wodonga,regional,2026-03-13,2026-03-16,2026-03-18,In Transit,Late,2,1-3 Days Late,2026-03
+DEL-0031,ORD-0031,CUST-0069,Perth Freight,metro,2026-03-13,2026-03-23,2026-03-18,In Transit,On Time,0,On Time,2026-03
+DEL-0171,ORD-0171,CUST-0015,Bendigo Central,regional,2026-03-12,2026-03-17,2026-03-18,Delivered - Late,Late,1,1-3 Days Late,2026-03
+DEL-0171,ORD-0171,CUST-0015,Bendigo Central,regional,2026-03-12,2026-03-17,2026-03-18,Delivered - Late,Late,1,1-3 Days Late,2026-03
+DEL-0100,ORD-0100,CUST-0070,Brisbane Hub,metro,2026-03-14,2026-03-19,2026-03-18,In Transit,On Time,0,On Time,2026-03
+DEL-0031,ORD-0031,CUST-0069,Perth Freight,metro,2026-03-13,2026-03-23,2026-03-18,In Transit,On Time,0,On Time,2026-03
+DEL-0067,ORD-0067,CUST-0019,Albury Wodonga,regional,2026-03-13,2026-03-16,2026-03-18,In Transit,Late,2,1-3 Days Late,2026-03
+DEL-0031,ORD-0031,CUST-0069,Perth Freight,metro,2026-03-13,2026-03-23,2026-03-18,In Transit,On Time,0,On Time,2026-03
+DEL-0067,ORD-0067,CUST-0019,Albury Wodonga,regional,2026-03-13,2026-03-16,2026-03-18,In Transit,Late,2,1-3 Days Late,2026-03
+DEL-0100,ORD-0100,CUST-0070,Brisbane Hub,metro,2026-03-14,2026-03-19,2026-03-18,In Transit,On Time,0,On Time,2026-03
+DEL-0100,ORD-0100,CUST-0070,Brisbane Hub,metro,2026-03-14,2026-03-19,2026-03-18,In Transit,On Time,0,On Time,2026-03
+DEL-0171,ORD-0171,CUST-0015,Bendigo Central,regional,2026-03-12,2026-03-17,2026-03-18,Delivered - Late,Late,1,1-3 Days Late,2026-03
+DEL-0067,ORD-0067,CUST-0019,Albury Wodonga,regional,2026-03-13,2026-03-16,2026-03-18,In Transit,Late,2,1-3 Days Late,2026-03
+DEL-0031,ORD-0031,CUST-0069,Perth Freight,metro,2026-03-13,2026-03-23,2026-03-18,In Transit,On Time,0,On Time,2026-03
+DEL-0150,ORD-0150,CUST-0071,Brisbane Hub,metro,2026-03-16,2026-03-19,2026-03-19,Delivered,On Time,0,On Time,2026-03
+DEL-0150,ORD-0150,CUST-0071,Brisbane Hub,metro,2026-03-16,2026-03-19,2026-03-19,Delivered,On Time,0,On Time,2026-03
+DEL-0150,ORD-0150,CUST-0071,Brisbane Hub,metro,2026-03-16,2026-03-19,2026-03-19,Delivered,On Time,0,On Time,2026-03
+DEL-0150,ORD-0150,CUST-0071,Brisbane Hub,metro,2026-03-16,2026-03-19,2026-03-19,Delivered,On Time,0,On Time,2026-03
+DEL-0150,ORD-0150,CUST-0071,Brisbane Hub,metro,2026-03-16,2026-03-19,2026-03-19,Delivered,On Time,0,On Time,2026-03
+DEL-0083,ORD-0083,CUST-0038,Alice Springs,remote,2026-03-13,2026-03-19,2026-03-20,Delivered,Late,1,1-3 Days Late,2026-03
+DEL-0058,ORD-0058,CUST-0048,Townsville North,regional,2026-03-16,2026-03-26,2026-03-20,In Transit,On Time,0,On Time,2026-03
+DEL-0058,ORD-0058,CUST-0048,Townsville North,regional,2026-03-16,2026-03-26,2026-03-20,In Transit,On Time,0,On Time,2026-03
+DEL-0058,ORD-0058,CUST-0048,Townsville North,regional,2026-03-16,2026-03-26,2026-03-20,In Transit,On Time,0,On Time,2026-03
+DEL-0083,ORD-0083,CUST-0038,Alice Springs,remote,2026-03-13,2026-03-19,2026-03-20,Delivered,Late,1,1-3 Days Late,2026-03
+DEL-0058,ORD-0058,CUST-0048,Townsville North,regional,2026-03-16,2026-03-26,2026-03-20,In Transit,On Time,0,On Time,2026-03
+DEL-0083,ORD-0083,CUST-0038,Alice Springs,remote,2026-03-13,2026-03-19,2026-03-20,Delivered,Late,1,1-3 Days Late,2026-03
+DEL-0083,ORD-0083,CUST-0038,Alice Springs,remote,2026-03-13,2026-03-19,2026-03-20,Delivered,Late,1,1-3 Days Late,2026-03
+DEL-0083,ORD-0083,CUST-0038,Alice Springs,remote,2026-03-13,2026-03-19,2026-03-20,Delivered,Late,1,1-3 Days Late,2026-03
+DEL-0058,ORD-0058,CUST-0048,Townsville North,regional,2026-03-16,2026-03-26,2026-03-20,In Transit,On Time,0,On Time,2026-03
+DEL-0091,ORD-0091,CUST-0081,Broome North West,remote,2026-03-19,2026-03-28,2026-03-21,Delivered,On Time,0,On Time,2026-03
+DEL-0018,ORD-0018,CUST-0083,Bendigo Central,regional,2026-03-14,2026-03-21,2026-03-21,Delivered,On Time,0,On Time,2026-03
+DEL-0091,ORD-0091,CUST-0081,Broome North West,remote,2026-03-19,2026-03-28,2026-03-21,Delivered,On Time,0,On Time,2026-03
+DEL-0190,ORD-0190,CUST-0088,Hobart Terminal,metro,2026-03-17,2026-03-22,2026-03-21,Delivered - Late,On Time,0,On Time,2026-03
+DEL-0190,ORD-0190,CUST-0088,Hobart Terminal,metro,2026-03-17,2026-03-22,2026-03-21,Delivered - Late,On Time,0,On Time,2026-03
+DEL-0091,ORD-0091,CUST-0081,Broome North West,remote,2026-03-19,2026-03-28,2026-03-21,Delivered,On Time,0,On Time,2026-03
+DEL-0018,ORD-0018,CUST-0083,Bendigo Central,regional,2026-03-14,2026-03-21,2026-03-21,Delivered,On Time,0,On Time,2026-03
+DEL-0190,ORD-0190,CUST-0088,Hobart Terminal,metro,2026-03-17,2026-03-22,2026-03-21,Delivered - Late,On Time,0,On Time,2026-03
+DEL-0018,ORD-0018,CUST-0083,Bendigo Central,regional,2026-03-14,2026-03-21,2026-03-21,Delivered,On Time,0,On Time,2026-03
+DEL-0091,ORD-0091,CUST-0081,Broome North West,remote,2026-03-19,2026-03-28,2026-03-21,Delivered,On Time,0,On Time,2026-03
+DEL-0018,ORD-0018,CUST-0083,Bendigo Central,regional,2026-03-14,2026-03-21,2026-03-21,Delivered,On Time,0,On Time,2026-03
+DEL-0190,ORD-0190,CUST-0088,Hobart Terminal,metro,2026-03-17,2026-03-22,2026-03-21,Delivered - Late,On Time,0,On Time,2026-03
+DEL-0190,ORD-0190,CUST-0088,Hobart Terminal,metro,2026-03-17,2026-03-22,2026-03-21,Delivered - Late,On Time,0,On Time,2026-03
+DEL-0091,ORD-0091,CUST-0081,Broome North West,remote,2026-03-19,2026-03-28,2026-03-21,Delivered,On Time,0,On Time,2026-03
+DEL-0018,ORD-0018,CUST-0083,Bendigo Central,regional,2026-03-14,2026-03-21,2026-03-21,Delivered,On Time,0,On Time,2026-03
+DEL-0012,ORD-0012,CUST-0082,Geelong South West,regional,2026-03-16,2026-03-24,2026-03-23,Delivered,On Time,0,On Time,2026-03
+DEL-0012,ORD-0012,CUST-0082,Geelong South West,regional,2026-03-16,2026-03-24,2026-03-23,Delivered,On Time,0,On Time,2026-03
+DEL-0012,ORD-0012,CUST-0082,Geelong South West,regional,2026-03-16,2026-03-24,2026-03-23,Delivered,On Time,0,On Time,2026-03
+DEL-0012,ORD-0012,CUST-0082,Geelong South West,regional,2026-03-16,2026-03-24,2026-03-23,Delivered,On Time,0,On Time,2026-03
+DEL-0012,ORD-0012,CUST-0082,Geelong South West,regional,2026-03-16,2026-03-24,2026-03-23,Delivered,On Time,0,On Time,2026-03
+DEL-0073,ORD-0073,CUST-0061,Darwin Depot,regional,2026-03-20,2026-03-30,2026-03-24,Delivered - Late,On Time,0,On Time,2026-03
+DEL-0189,ORD-0189,CUST-0048,Albury Wodonga,regional,2026-03-15,2026-03-21,2026-03-24,Delivered - Late,Late,3,1-3 Days Late,2026-03
+DEL-0189,ORD-0189,CUST-0048,Albury Wodonga,regional,2026-03-15,2026-03-21,2026-03-24,Delivered - Late,Late,3,1-3 Days Late,2026-03
+DEL-0189,ORD-0189,CUST-0048,Albury Wodonga,regional,2026-03-15,2026-03-21,2026-03-24,Delivered - Late,Late,3,1-3 Days Late,2026-03
+DEL-0072,ORD-0072,CUST-0032,Newcastle Regional,regional,2026-03-16,2026-03-20,2026-03-24,Delivered,Late,4,4-7 Days Late,2026-03
+DEL-0073,ORD-0073,CUST-0061,Darwin Depot,regional,2026-03-20,2026-03-30,2026-03-24,Delivered - Late,On Time,0,On Time,2026-03
+DEL-0072,ORD-0072,CUST-0032,Newcastle Regional,regional,2026-03-16,2026-03-20,2026-03-24,Delivered,Late,4,4-7 Days Late,2026-03
+DEL-0189,ORD-0189,CUST-0048,Albury Wodonga,regional,2026-03-15,2026-03-21,2026-03-24,Delivered - Late,Late,3,1-3 Days Late,2026-03
+DEL-0189,ORD-0189,CUST-0048,Albury Wodonga,regional,2026-03-15,2026-03-21,2026-03-24,Delivered - Late,Late,3,1-3 Days Late,2026-03
+DEL-0072,ORD-0072,CUST-0032,Newcastle Regional,regional,2026-03-16,2026-03-20,2026-03-24,Delivered,Late,4,4-7 Days Late,2026-03
+DEL-0073,ORD-0073,CUST-0061,Darwin Depot,regional,2026-03-20,2026-03-30,2026-03-24,Delivered - Late,On Time,0,On Time,2026-03
+DEL-0072,ORD-0072,CUST-0032,Newcastle Regional,regional,2026-03-16,2026-03-20,2026-03-24,Delivered,Late,4,4-7 Days Late,2026-03
+DEL-0072,ORD-0072,CUST-0032,Newcastle Regional,regional,2026-03-16,2026-03-20,2026-03-24,Delivered,Late,4,4-7 Days Late,2026-03
+DEL-0073,ORD-0073,CUST-0061,Darwin Depot,regional,2026-03-20,2026-03-30,2026-03-24,Delivered - Late,On Time,0,On Time,2026-03
+DEL-0073,ORD-0073,CUST-0061,Darwin Depot,regional,2026-03-20,2026-03-30,2026-03-24,Delivered - Late,On Time,0,On Time,2026-03
+DEL-0003,ORD-0003,CUST-0004,Brisbane Hub,metro,2026-03-22,2026-03-28,2026-03-25,Delivered,On Time,0,On Time,2026-03
+DEL-0003,ORD-0003,CUST-0004,Brisbane Hub,metro,2026-03-22,2026-03-28,2026-03-25,Delivered,On Time,0,On Time,2026-03
+DEL-0003,ORD-0003,CUST-0004,Brisbane Hub,metro,2026-03-22,2026-03-28,2026-03-25,Delivered,On Time,0,On Time,2026-03
+DEL-0003,ORD-0003,CUST-0004,Brisbane Hub,metro,2026-03-22,2026-03-28,2026-03-25,Delivered,On Time,0,On Time,2026-03
+DEL-0003,ORD-0003,CUST-0004,Brisbane Hub,metro,2026-03-22,2026-03-28,2026-03-25,Delivered,On Time,0,On Time,2026-03
+DEL-0131,ORD-0131,CUST-0025,Brisbane Hub,metro,2026-03-24,2026-04-02,2026-03-26,Delivered - Late,On Time,0,On Time,2026-03
+DEL-0131,ORD-0131,CUST-0025,Brisbane Hub,metro,2026-03-24,2026-04-02,2026-03-26,Delivered - Late,On Time,0,On Time,2026-03
+DEL-0116,ORD-0116,CUST-0015,Broome North West,remote,2026-03-22,2026-04-01,2026-03-26,Delivered,On Time,0,On Time,2026-03
+DEL-0116,ORD-0116,CUST-0015,Broome North West,remote,2026-03-22,2026-04-01,2026-03-26,Delivered,On Time,0,On Time,2026-03
+DEL-0042,ORD-0042,CUST-0014,Darwin Depot,regional,2026-03-19,2026-03-25,2026-03-26,Delivered,Late,1,1-3 Days Late,2026-03
+DEL-0006,ORD-0006,CUST-0036,Perth Freight,metro,2026-03-21,2026-03-29,2026-03-26,In Transit,On Time,0,On Time,2026-03
+DEL-0042,ORD-0042,CUST-0014,Darwin Depot,regional,2026-03-19,2026-03-25,2026-03-26,Delivered,Late,1,1-3 Days Late,2026-03
+DEL-0131,ORD-0131,CUST-0025,Brisbane Hub,metro,2026-03-24,2026-04-02,2026-03-26,Delivered - Late,On Time,0,On Time,2026-03
+DEL-0131,ORD-0131,CUST-0025,Brisbane Hub,metro,2026-03-24,2026-04-02,2026-03-26,Delivered - Late,On Time,0,On Time,2026-03
+DEL-0116,ORD-0116,CUST-0015,Broome North West,remote,2026-03-22,2026-04-01,2026-03-26,Delivered,On Time,0,On Time,2026-03
+DEL-0042,ORD-0042,CUST-0014,Darwin Depot,regional,2026-03-19,2026-03-25,2026-03-26,Delivered,Late,1,1-3 Days Late,2026-03
+DEL-0006,ORD-0006,CUST-0036,Perth Freight,metro,2026-03-21,2026-03-29,2026-03-26,In Transit,On Time,0,On Time,2026-03
+DEL-0116,ORD-0116,CUST-0015,Broome North West,remote,2026-03-22,2026-04-01,2026-03-26,Delivered,On Time,0,On Time,2026-03
+DEL-0042,ORD-0042,CUST-0014,Darwin Depot,regional,2026-03-19,2026-03-25,2026-03-26,Delivered,Late,1,1-3 Days Late,2026-03
+DEL-0006,ORD-0006,CUST-0036,Perth Freight,metro,2026-03-21,2026-03-29,2026-03-26,In Transit,On Time,0,On Time,2026-03
+DEL-0006,ORD-0006,CUST-0036,Perth Freight,metro,2026-03-21,2026-03-29,2026-03-26,In Transit,On Time,0,On Time,2026-03
+DEL-0116,ORD-0116,CUST-0015,Broome North West,remote,2026-03-22,2026-04-01,2026-03-26,Delivered,On Time,0,On Time,2026-03
+DEL-0006,ORD-0006,CUST-0036,Perth Freight,metro,2026-03-21,2026-03-29,2026-03-26,In Transit,On Time,0,On Time,2026-03
+DEL-0131,ORD-0131,CUST-0025,Brisbane Hub,metro,2026-03-24,2026-04-02,2026-03-26,Delivered - Late,On Time,0,On Time,2026-03
+DEL-0042,ORD-0042,CUST-0014,Darwin Depot,regional,2026-03-19,2026-03-25,2026-03-26,Delivered,Late,1,1-3 Days Late,2026-03
+DEL-0068,ORD-0068,CUST-0006,Geelong South West,regional,2026-03-21,2026-03-27,2026-03-27,Delivered,On Time,0,On Time,2026-03
+DEL-0029,ORD-0029,CUST-0047,Townsville North,regional,2026-03-24,2026-03-27,2026-03-27,Delivered - Late,On Time,0,On Time,2026-03
+DEL-0017,ORD-0017,CUST-0073,Cairns Far North,regional,2026-03-21,2026-03-31,2026-03-27,In Transit,On Time,0,On Time,2026-03
+DEL-0115,ORD-0115,CUST-0003,Mount Isa QLD,remote,2026-03-15,2026-03-21,2026-03-27,In Transit,Late,6,4-7 Days Late,2026-03
+DEL-0017,ORD-0017,CUST-0073,Cairns Far North,regional,2026-03-21,2026-03-31,2026-03-27,In Transit,On Time,0,On Time,2026-03
+DEL-0115,ORD-0115,CUST-0003,Mount Isa QLD,remote,2026-03-15,2026-03-21,2026-03-27,In Transit,Late,6,4-7 Days Late,2026-03
+DEL-0029,ORD-0029,CUST-0047,Townsville North,regional,2026-03-24,2026-03-27,2026-03-27,Delivered - Late,On Time,0,On Time,2026-03
+DEL-0017,ORD-0017,CUST-0073,Cairns Far North,regional,2026-03-21,2026-03-31,2026-03-27,In Transit,On Time,0,On Time,2026-03
+DEL-0029,ORD-0029,CUST-0047,Townsville North,regional,2026-03-24,2026-03-27,2026-03-27,Delivered - Late,On Time,0,On Time,2026-03
+DEL-0115,ORD-0115,CUST-0003,Mount Isa QLD,remote,2026-03-15,2026-03-21,2026-03-27,In Transit,Late,6,4-7 Days Late,2026-03
+DEL-0068,ORD-0068,CUST-0006,Geelong South West,regional,2026-03-21,2026-03-27,2026-03-27,Delivered,On Time,0,On Time,2026-03
+DEL-0068,ORD-0068,CUST-0006,Geelong South West,regional,2026-03-21,2026-03-27,2026-03-27,Delivered,On Time,0,On Time,2026-03
+DEL-0068,ORD-0068,CUST-0006,Geelong South West,regional,2026-03-21,2026-03-27,2026-03-27,Delivered,On Time,0,On Time,2026-03
+DEL-0029,ORD-0029,CUST-0047,Townsville North,regional,2026-03-24,2026-03-27,2026-03-27,Delivered - Late,On Time,0,On Time,2026-03
+DEL-0068,ORD-0068,CUST-0006,Geelong South West,regional,2026-03-21,2026-03-27,2026-03-27,Delivered,On Time,0,On Time,2026-03
+DEL-0029,ORD-0029,CUST-0047,Townsville North,regional,2026-03-24,2026-03-27,2026-03-27,Delivered - Late,On Time,0,On Time,2026-03
+DEL-0115,ORD-0115,CUST-0003,Mount Isa QLD,remote,2026-03-15,2026-03-21,2026-03-27,In Transit,Late,6,4-7 Days Late,2026-03
+DEL-0017,ORD-0017,CUST-0073,Cairns Far North,regional,2026-03-21,2026-03-31,2026-03-27,In Transit,On Time,0,On Time,2026-03
+DEL-0115,ORD-0115,CUST-0003,Mount Isa QLD,remote,2026-03-15,2026-03-21,2026-03-27,In Transit,Late,6,4-7 Days Late,2026-03
+DEL-0017,ORD-0017,CUST-0073,Cairns Far North,regional,2026-03-21,2026-03-31,2026-03-27,In Transit,On Time,0,On Time,2026-03
+DEL-0136,ORD-0136,CUST-0040,Newcastle Regional,regional,2026-03-23,2026-03-27,2026-03-28,Delivered - Late,Late,1,1-3 Days Late,2026-03
+DEL-0136,ORD-0136,CUST-0040,Newcastle Regional,regional,2026-03-23,2026-03-27,2026-03-28,Delivered - Late,Late,1,1-3 Days Late,2026-03
+DEL-0099,ORD-0099,CUST-0092,Townsville North,regional,2026-03-23,2026-03-30,2026-03-28,Delivered - Late,On Time,0,On Time,2026-03
+DEL-0136,ORD-0136,CUST-0040,Newcastle Regional,regional,2026-03-23,2026-03-27,2026-03-28,Delivered - Late,Late,1,1-3 Days Late,2026-03
+DEL-0099,ORD-0099,CUST-0092,Townsville North,regional,2026-03-23,2026-03-30,2026-03-28,Delivered - Late,On Time,0,On Time,2026-03
+DEL-0099,ORD-0099,CUST-0092,Townsville North,regional,2026-03-23,2026-03-30,2026-03-28,Delivered - Late,On Time,0,On Time,2026-03
+DEL-0099,ORD-0099,CUST-0092,Townsville North,regional,2026-03-23,2026-03-30,2026-03-28,Delivered - Late,On Time,0,On Time,2026-03
+DEL-0136,ORD-0136,CUST-0040,Newcastle Regional,regional,2026-03-23,2026-03-27,2026-03-28,Delivered - Late,Late,1,1-3 Days Late,2026-03
+DEL-0099,ORD-0099,CUST-0092,Townsville North,regional,2026-03-23,2026-03-30,2026-03-28,Delivered - Late,On Time,0,On Time,2026-03
+DEL-0136,ORD-0136,CUST-0040,Newcastle Regional,regional,2026-03-23,2026-03-27,2026-03-28,Delivered - Late,Late,1,1-3 Days Late,2026-03
+DEL-0037,ORD-0037,CUST-0010,Kalgoorlie West,remote,2026-03-24,2026-03-31,2026-03-29,Delivered - Late,On Time,0,On Time,2026-03
+DEL-0133,ORD-0133,CUST-0012,Townsville North,regional,2026-03-22,2026-03-31,2026-03-29,In Transit,On Time,0,On Time,2026-03
+DEL-0133,ORD-0133,CUST-0012,Townsville North,regional,2026-03-22,2026-03-31,2026-03-29,In Transit,On Time,0,On Time,2026-03
+DEL-0037,ORD-0037,CUST-0010,Kalgoorlie West,remote,2026-03-24,2026-03-31,2026-03-29,Delivered - Late,On Time,0,On Time,2026-03
+DEL-0037,ORD-0037,CUST-0010,Kalgoorlie West,remote,2026-03-24,2026-03-31,2026-03-29,Delivered - Late,On Time,0,On Time,2026-03
+DEL-0037,ORD-0037,CUST-0010,Kalgoorlie West,remote,2026-03-24,2026-03-31,2026-03-29,Delivered - Late,On Time,0,On Time,2026-03
+DEL-0133,ORD-0133,CUST-0012,Townsville North,regional,2026-03-22,2026-03-31,2026-03-29,In Transit,On Time,0,On Time,2026-03
+DEL-0133,ORD-0133,CUST-0012,Townsville North,regional,2026-03-22,2026-03-31,2026-03-29,In Transit,On Time,0,On Time,2026-03
+DEL-0133,ORD-0133,CUST-0012,Townsville North,regional,2026-03-22,2026-03-31,2026-03-29,In Transit,On Time,0,On Time,2026-03
+DEL-0037,ORD-0037,CUST-0010,Kalgoorlie West,remote,2026-03-24,2026-03-31,2026-03-29,Delivered - Late,On Time,0,On Time,2026-03
+DEL-0036,ORD-0036,CUST-0010,Melbourne Central,metro,2026-03-23,2026-03-27,2026-03-30,Delivered,Late,3,1-3 Days Late,2026-03
+DEL-0019,ORD-0019,CUST-0072,Alice Springs,remote,2026-03-26,2026-04-04,2026-03-30,Delivered - Late,On Time,0,On Time,2026-03
+DEL-0196,ORD-0196,CUST-0062,Adelaide Central,metro,2026-03-24,2026-04-02,2026-03-30,Delivered,On Time,0,On Time,2026-03
+DEL-0126,ORD-0126,CUST-0094,Broome North West,remote,2026-03-27,2026-04-04,2026-03-30,Delivered,On Time,0,On Time,2026-03
+DEL-0019,ORD-0019,CUST-0072,Alice Springs,remote,2026-03-26,2026-04-04,2026-03-30,Delivered - Late,On Time,0,On Time,2026-03
+DEL-0036,ORD-0036,CUST-0010,Melbourne Central,metro,2026-03-23,2026-03-27,2026-03-30,Delivered,Late,3,1-3 Days Late,2026-03
+DEL-0036,ORD-0036,CUST-0010,Melbourne Central,metro,2026-03-23,2026-03-27,2026-03-30,Delivered,Late,3,1-3 Days Late,2026-03
+DEL-0126,ORD-0126,CUST-0094,Broome North West,remote,2026-03-27,2026-04-04,2026-03-30,Delivered,On Time,0,On Time,2026-03
+DEL-0196,ORD-0196,CUST-0062,Adelaide Central,metro,2026-03-24,2026-04-02,2026-03-30,Delivered,On Time,0,On Time,2026-03
+DEL-0196,ORD-0196,CUST-0062,Adelaide Central,metro,2026-03-24,2026-04-02,2026-03-30,Delivered,On Time,0,On Time,2026-03
+DEL-0196,ORD-0196,CUST-0062,Adelaide Central,metro,2026-03-24,2026-04-02,2026-03-30,Delivered,On Time,0,On Time,2026-03
+DEL-0196,ORD-0196,CUST-0062,Adelaide Central,metro,2026-03-24,2026-04-02,2026-03-30,Delivered,On Time,0,On Time,2026-03
+DEL-0126,ORD-0126,CUST-0094,Broome North West,remote,2026-03-27,2026-04-04,2026-03-30,Delivered,On Time,0,On Time,2026-03
+DEL-0019,ORD-0019,CUST-0072,Alice Springs,remote,2026-03-26,2026-04-04,2026-03-30,Delivered - Late,On Time,0,On Time,2026-03
+DEL-0126,ORD-0126,CUST-0094,Broome North West,remote,2026-03-27,2026-04-04,2026-03-30,Delivered,On Time,0,On Time,2026-03
+DEL-0019,ORD-0019,CUST-0072,Alice Springs,remote,2026-03-26,2026-04-04,2026-03-30,Delivered - Late,On Time,0,On Time,2026-03
+DEL-0126,ORD-0126,CUST-0094,Broome North West,remote,2026-03-27,2026-04-04,2026-03-30,Delivered,On Time,0,On Time,2026-03
+DEL-0036,ORD-0036,CUST-0010,Melbourne Central,metro,2026-03-23,2026-03-27,2026-03-30,Delivered,Late,3,1-3 Days Late,2026-03
+DEL-0019,ORD-0019,CUST-0072,Alice Springs,remote,2026-03-26,2026-04-04,2026-03-30,Delivered - Late,On Time,0,On Time,2026-03
+DEL-0036,ORD-0036,CUST-0010,Melbourne Central,metro,2026-03-23,2026-03-27,2026-03-30,Delivered,Late,3,1-3 Days Late,2026-03
+DEL-0047,ORD-0047,CUST-0001,Wollongong East,regional,2026-03-26,2026-04-05,2026-03-31,Delivered - Late,On Time,0,On Time,2026-03
+DEL-0047,ORD-0047,CUST-0001,Wollongong East,regional,2026-03-26,2026-04-05,2026-03-31,Delivered - Late,On Time,0,On Time,2026-03
+DEL-0047,ORD-0047,CUST-0001,Wollongong East,regional,2026-03-26,2026-04-05,2026-03-31,Delivered - Late,On Time,0,On Time,2026-03
+DEL-0047,ORD-0047,CUST-0001,Wollongong East,regional,2026-03-26,2026-04-05,2026-03-31,Delivered - Late,On Time,0,On Time,2026-03
+DEL-0047,ORD-0047,CUST-0001,Wollongong East,regional,2026-03-26,2026-04-05,2026-03-31,Delivered - Late,On Time,0,On Time,2026-03
+DEL-0097,ORD-0097,CUST-0061,Bendigo Central,regional,2026-03-26,2026-04-01,2026-04-01,Delivered,On Time,0,On Time,2026-04
+DEL-0097,ORD-0097,CUST-0061,Bendigo Central,regional,2026-03-26,2026-04-01,2026-04-01,Delivered,On Time,0,On Time,2026-04
+DEL-0097,ORD-0097,CUST-0061,Bendigo Central,regional,2026-03-26,2026-04-01,2026-04-01,Delivered,On Time,0,On Time,2026-04
+DEL-0110,ORD-0110,CUST-0024,Melbourne Central,metro,2026-03-26,2026-04-04,2026-04-01,In Transit,On Time,0,On Time,2026-04
+DEL-0110,ORD-0110,CUST-0024,Melbourne Central,metro,2026-03-26,2026-04-04,2026-04-01,In Transit,On Time,0,On Time,2026-04
+DEL-0097,ORD-0097,CUST-0061,Bendigo Central,regional,2026-03-26,2026-04-01,2026-04-01,Delivered,On Time,0,On Time,2026-04
+DEL-0110,ORD-0110,CUST-0024,Melbourne Central,metro,2026-03-26,2026-04-04,2026-04-01,In Transit,On Time,0,On Time,2026-04
+DEL-0110,ORD-0110,CUST-0024,Melbourne Central,metro,2026-03-26,2026-04-04,2026-04-01,In Transit,On Time,0,On Time,2026-04
+DEL-0097,ORD-0097,CUST-0061,Bendigo Central,regional,2026-03-26,2026-04-01,2026-04-01,Delivered,On Time,0,On Time,2026-04
+DEL-0110,ORD-0110,CUST-0024,Melbourne Central,metro,2026-03-26,2026-04-04,2026-04-01,In Transit,On Time,0,On Time,2026-04
+DEL-0016,ORD-0016,CUST-0041,Wollongong East,regional,2026-03-26,2026-03-30,2026-04-03,In Transit,Late,4,4-7 Days Late,2026-04
+DEL-0085,ORD-0085,CUST-0001,Townsville North,regional,2026-03-28,2026-04-03,2026-04-03,Delivered - Late,On Time,0,On Time,2026-04
+DEL-0085,ORD-0085,CUST-0001,Townsville North,regional,2026-03-28,2026-04-03,2026-04-03,Delivered - Late,On Time,0,On Time,2026-04
+DEL-0016,ORD-0016,CUST-0041,Wollongong East,regional,2026-03-26,2026-03-30,2026-04-03,In Transit,Late,4,4-7 Days Late,2026-04
+DEL-0164,ORD-0164,CUST-0059,Brisbane Hub,metro,2026-03-31,2026-04-07,2026-04-03,Delivered,On Time,0,On Time,2026-04
+DEL-0151,ORD-0151,CUST-0077,Mackay North,regional,2026-03-29,2026-04-01,2026-04-03,Delivered - Late,Late,2,1-3 Days Late,2026-04
+DEL-0140,ORD-0140,CUST-0069,Perth Freight,metro,2026-03-27,2026-03-30,2026-04-03,Delivered,Late,4,4-7 Days Late,2026-04
+DEL-0151,ORD-0151,CUST-0077,Mackay North,regional,2026-03-29,2026-04-01,2026-04-03,Delivered - Late,Late,2,1-3 Days Late,2026-04
+DEL-0140,ORD-0140,CUST-0069,Perth Freight,metro,2026-03-27,2026-03-30,2026-04-03,Delivered,Late,4,4-7 Days Late,2026-04
+DEL-0151,ORD-0151,CUST-0077,Mackay North,regional,2026-03-29,2026-04-01,2026-04-03,Delivered - Late,Late,2,1-3 Days Late,2026-04
+DEL-0085,ORD-0085,CUST-0001,Townsville North,regional,2026-03-28,2026-04-03,2026-04-03,Delivered - Late,On Time,0,On Time,2026-04
+DEL-0151,ORD-0151,CUST-0077,Mackay North,regional,2026-03-29,2026-04-01,2026-04-03,Delivered - Late,Late,2,1-3 Days Late,2026-04
+DEL-0016,ORD-0016,CUST-0041,Wollongong East,regional,2026-03-26,2026-03-30,2026-04-03,In Transit,Late,4,4-7 Days Late,2026-04
+DEL-0140,ORD-0140,CUST-0069,Perth Freight,metro,2026-03-27,2026-03-30,2026-04-03,Delivered,Late,4,4-7 Days Late,2026-04
+DEL-0085,ORD-0085,CUST-0001,Townsville North,regional,2026-03-28,2026-04-03,2026-04-03,Delivered - Late,On Time,0,On Time,2026-04
+DEL-0164,ORD-0164,CUST-0059,Brisbane Hub,metro,2026-03-31,2026-04-07,2026-04-03,Delivered,On Time,0,On Time,2026-04
+DEL-0016,ORD-0016,CUST-0041,Wollongong East,regional,2026-03-26,2026-03-30,2026-04-03,In Transit,Late,4,4-7 Days Late,2026-04
+DEL-0151,ORD-0151,CUST-0077,Mackay North,regional,2026-03-29,2026-04-01,2026-04-03,Delivered - Late,Late,2,1-3 Days Late,2026-04
+DEL-0164,ORD-0164,CUST-0059,Brisbane Hub,metro,2026-03-31,2026-04-07,2026-04-03,Delivered,On Time,0,On Time,2026-04
+DEL-0140,ORD-0140,CUST-0069,Perth Freight,metro,2026-03-27,2026-03-30,2026-04-03,Delivered,Late,4,4-7 Days Late,2026-04
+DEL-0016,ORD-0016,CUST-0041,Wollongong East,regional,2026-03-26,2026-03-30,2026-04-03,In Transit,Late,4,4-7 Days Late,2026-04
+DEL-0164,ORD-0164,CUST-0059,Brisbane Hub,metro,2026-03-31,2026-04-07,2026-04-03,Delivered,On Time,0,On Time,2026-04
+DEL-0164,ORD-0164,CUST-0059,Brisbane Hub,metro,2026-03-31,2026-04-07,2026-04-03,Delivered,On Time,0,On Time,2026-04
+DEL-0140,ORD-0140,CUST-0069,Perth Freight,metro,2026-03-27,2026-03-30,2026-04-03,Delivered,Late,4,4-7 Days Late,2026-04
+DEL-0085,ORD-0085,CUST-0001,Townsville North,regional,2026-03-28,2026-04-03,2026-04-03,Delivered - Late,On Time,0,On Time,2026-04
+DEL-0177,ORD-0177,CUST-0062,Geelong South West,regional,2026-04-02,2026-04-11,2026-04-06,Delivered,On Time,0,On Time,2026-04
+DEL-0147,ORD-0147,CUST-0058,Bendigo Central,regional,2026-03-29,2026-04-07,2026-04-06,Delivered - Late,On Time,0,On Time,2026-04
+DEL-0054,ORD-0054,CUST-0092,Cairns Far North,regional,2026-03-24,2026-03-31,2026-04-06,Delivered - Late,Late,6,4-7 Days Late,2026-04
+DEL-0163,ORD-0163,CUST-0089,Mackay North,regional,2026-03-28,2026-04-06,2026-04-06,Delivered,On Time,0,On Time,2026-04
+DEL-0147,ORD-0147,CUST-0058,Bendigo Central,regional,2026-03-29,2026-04-07,2026-04-06,Delivered - Late,On Time,0,On Time,2026-04
+DEL-0163,ORD-0163,CUST-0089,Mackay North,regional,2026-03-28,2026-04-06,2026-04-06,Delivered,On Time,0,On Time,2026-04
+DEL-0163,ORD-0163,CUST-0089,Mackay North,regional,2026-03-28,2026-04-06,2026-04-06,Delivered,On Time,0,On Time,2026-04
+DEL-0163,ORD-0163,CUST-0089,Mackay North,regional,2026-03-28,2026-04-06,2026-04-06,Delivered,On Time,0,On Time,2026-04
+DEL-0163,ORD-0163,CUST-0089,Mackay North,regional,2026-03-28,2026-04-06,2026-04-06,Delivered,On Time,0,On Time,2026-04
+DEL-0177,ORD-0177,CUST-0062,Geelong South West,regional,2026-04-02,2026-04-11,2026-04-06,Delivered,On Time,0,On Time,2026-04
+DEL-0177,ORD-0177,CUST-0062,Geelong South West,regional,2026-04-02,2026-04-11,2026-04-06,Delivered,On Time,0,On Time,2026-04
+DEL-0147,ORD-0147,CUST-0058,Bendigo Central,regional,2026-03-29,2026-04-07,2026-04-06,Delivered - Late,On Time,0,On Time,2026-04
+DEL-0177,ORD-0177,CUST-0062,Geelong South West,regional,2026-04-02,2026-04-11,2026-04-06,Delivered,On Time,0,On Time,2026-04
+DEL-0054,ORD-0054,CUST-0092,Cairns Far North,regional,2026-03-24,2026-03-31,2026-04-06,Delivered - Late,Late,6,4-7 Days Late,2026-04
+DEL-0177,ORD-0177,CUST-0062,Geelong South West,regional,2026-04-02,2026-04-11,2026-04-06,Delivered,On Time,0,On Time,2026-04
+DEL-0054,ORD-0054,CUST-0092,Cairns Far North,regional,2026-03-24,2026-03-31,2026-04-06,Delivered - Late,Late,6,4-7 Days Late,2026-04
+DEL-0043,ORD-0043,CUST-0055,Hobart Terminal,metro,2026-03-28,2026-04-07,2026-04-06,Delivered - Late,On Time,0,On Time,2026-04
+DEL-0054,ORD-0054,CUST-0092,Cairns Far North,regional,2026-03-24,2026-03-31,2026-04-06,Delivered - Late,Late,6,4-7 Days Late,2026-04
+DEL-0043,ORD-0043,CUST-0055,Hobart Terminal,metro,2026-03-28,2026-04-07,2026-04-06,Delivered - Late,On Time,0,On Time,2026-04
+DEL-0043,ORD-0043,CUST-0055,Hobart Terminal,metro,2026-03-28,2026-04-07,2026-04-06,Delivered - Late,On Time,0,On Time,2026-04
+DEL-0147,ORD-0147,CUST-0058,Bendigo Central,regional,2026-03-29,2026-04-07,2026-04-06,Delivered - Late,On Time,0,On Time,2026-04
+DEL-0147,ORD-0147,CUST-0058,Bendigo Central,regional,2026-03-29,2026-04-07,2026-04-06,Delivered - Late,On Time,0,On Time,2026-04
+DEL-0043,ORD-0043,CUST-0055,Hobart Terminal,metro,2026-03-28,2026-04-07,2026-04-06,Delivered - Late,On Time,0,On Time,2026-04
+DEL-0043,ORD-0043,CUST-0055,Hobart Terminal,metro,2026-03-28,2026-04-07,2026-04-06,Delivered - Late,On Time,0,On Time,2026-04
+DEL-0054,ORD-0054,CUST-0092,Cairns Far North,regional,2026-03-24,2026-03-31,2026-04-06,Delivered - Late,Late,6,4-7 Days Late,2026-04
+DEL-0095,ORD-0095,CUST-0072,Mount Isa QLD,remote,2026-03-31,2026-04-10,2026-04-07,In Transit,On Time,0,On Time,2026-04
+DEL-0095,ORD-0095,CUST-0072,Mount Isa QLD,remote,2026-03-31,2026-04-10,2026-04-07,In Transit,On Time,0,On Time,2026-04
+DEL-0095,ORD-0095,CUST-0072,Mount Isa QLD,remote,2026-03-31,2026-04-10,2026-04-07,In Transit,On Time,0,On Time,2026-04
+DEL-0095,ORD-0095,CUST-0072,Mount Isa QLD,remote,2026-03-31,2026-04-10,2026-04-07,In Transit,On Time,0,On Time,2026-04
+DEL-0095,ORD-0095,CUST-0072,Mount Isa QLD,remote,2026-03-31,2026-04-10,2026-04-07,In Transit,On Time,0,On Time,2026-04
+DEL-0194,ORD-0194,CUST-0010,Bendigo Central,regional,2026-04-03,2026-04-10,2026-04-08,In Transit,On Time,0,On Time,2026-04
+DEL-0014,ORD-0014,CUST-0021,Bendigo Central,regional,2026-04-06,2026-04-13,2026-04-08,Delivered,On Time,0,On Time,2026-04
+DEL-0194,ORD-0194,CUST-0010,Bendigo Central,regional,2026-04-03,2026-04-10,2026-04-08,In Transit,On Time,0,On Time,2026-04
+DEL-0014,ORD-0014,CUST-0021,Bendigo Central,regional,2026-04-06,2026-04-13,2026-04-08,Delivered,On Time,0,On Time,2026-04
+DEL-0080,ORD-0080,CUST-0069,Canberra Logistics,metro,2026-04-05,2026-04-14,2026-04-08,In Transit,On Time,0,On Time,2026-04
+DEL-0088,ORD-0088,CUST-0066,Mount Isa QLD,remote,2026-04-02,2026-04-06,2026-04-08,Delivered,Late,2,1-3 Days Late,2026-04
+DEL-0080,ORD-0080,CUST-0069,Canberra Logistics,metro,2026-04-05,2026-04-14,2026-04-08,In Transit,On Time,0,On Time,2026-04
+DEL-0088,ORD-0088,CUST-0066,Mount Isa QLD,remote,2026-04-02,2026-04-06,2026-04-08,Delivered,Late,2,1-3 Days Late,2026-04
+DEL-0014,ORD-0014,CUST-0021,Bendigo Central,regional,2026-04-06,2026-04-13,2026-04-08,Delivered,On Time,0,On Time,2026-04
+DEL-0194,ORD-0194,CUST-0010,Bendigo Central,regional,2026-04-03,2026-04-10,2026-04-08,In Transit,On Time,0,On Time,2026-04
+DEL-0088,ORD-0088,CUST-0066,Mount Isa QLD,remote,2026-04-02,2026-04-06,2026-04-08,Delivered,Late,2,1-3 Days Late,2026-04
+DEL-0014,ORD-0014,CUST-0021,Bendigo Central,regional,2026-04-06,2026-04-13,2026-04-08,Delivered,On Time,0,On Time,2026-04
+DEL-0014,ORD-0014,CUST-0021,Bendigo Central,regional,2026-04-06,2026-04-13,2026-04-08,Delivered,On Time,0,On Time,2026-04
+DEL-0080,ORD-0080,CUST-0069,Canberra Logistics,metro,2026-04-05,2026-04-14,2026-04-08,In Transit,On Time,0,On Time,2026-04
+DEL-0080,ORD-0080,CUST-0069,Canberra Logistics,metro,2026-04-05,2026-04-14,2026-04-08,In Transit,On Time,0,On Time,2026-04
+DEL-0080,ORD-0080,CUST-0069,Canberra Logistics,metro,2026-04-05,2026-04-14,2026-04-08,In Transit,On Time,0,On Time,2026-04
+DEL-0194,ORD-0194,CUST-0010,Bendigo Central,regional,2026-04-03,2026-04-10,2026-04-08,In Transit,On Time,0,On Time,2026-04
+DEL-0194,ORD-0194,CUST-0010,Bendigo Central,regional,2026-04-03,2026-04-10,2026-04-08,In Transit,On Time,0,On Time,2026-04
+DEL-0088,ORD-0088,CUST-0066,Mount Isa QLD,remote,2026-04-02,2026-04-06,2026-04-08,Delivered,Late,2,1-3 Days Late,2026-04
+DEL-0088,ORD-0088,CUST-0066,Mount Isa QLD,remote,2026-04-02,2026-04-06,2026-04-08,Delivered,Late,2,1-3 Days Late,2026-04
+DEL-0075,ORD-0075,CUST-0009,Newcastle Regional,regional,2026-04-04,2026-04-13,2026-04-09,In Transit,On Time,0,On Time,2026-04
+DEL-0075,ORD-0075,CUST-0009,Newcastle Regional,regional,2026-04-04,2026-04-13,2026-04-09,In Transit,On Time,0,On Time,2026-04
+DEL-0113,ORD-0113,CUST-0070,Melbourne Central,metro,2026-04-03,2026-04-09,2026-04-09,Delivered - Late,On Time,0,On Time,2026-04
+DEL-0135,ORD-0135,CUST-0055,Alice Springs,remote,2026-04-02,2026-04-10,2026-04-09,Delivered,On Time,0,On Time,2026-04
+DEL-0185,ORD-0185,CUST-0069,Wollongong East,regional,2026-03-31,2026-04-10,2026-04-09,Delivered - Late,On Time,0,On Time,2026-04
+DEL-0075,ORD-0075,CUST-0009,Newcastle Regional,regional,2026-04-04,2026-04-13,2026-04-09,In Transit,On Time,0,On Time,2026-04
+DEL-0113,ORD-0113,CUST-0070,Melbourne Central,metro,2026-04-03,2026-04-09,2026-04-09,Delivered - Late,On Time,0,On Time,2026-04
+DEL-0135,ORD-0135,CUST-0055,Alice Springs,remote,2026-04-02,2026-04-10,2026-04-09,Delivered,On Time,0,On Time,2026-04
+DEL-0185,ORD-0185,CUST-0069,Wollongong East,regional,2026-03-31,2026-04-10,2026-04-09,Delivered - Late,On Time,0,On Time,2026-04
+DEL-0075,ORD-0075,CUST-0009,Newcastle Regional,regional,2026-04-04,2026-04-13,2026-04-09,In Transit,On Time,0,On Time,2026-04
+DEL-0113,ORD-0113,CUST-0070,Melbourne Central,metro,2026-04-03,2026-04-09,2026-04-09,Delivered - Late,On Time,0,On Time,2026-04
+DEL-0135,ORD-0135,CUST-0055,Alice Springs,remote,2026-04-02,2026-04-10,2026-04-09,Delivered,On Time,0,On Time,2026-04
+DEL-0185,ORD-0185,CUST-0069,Wollongong East,regional,2026-03-31,2026-04-10,2026-04-09,Delivered - Late,On Time,0,On Time,2026-04
+DEL-0075,ORD-0075,CUST-0009,Newcastle Regional,regional,2026-04-04,2026-04-13,2026-04-09,In Transit,On Time,0,On Time,2026-04
+DEL-0113,ORD-0113,CUST-0070,Melbourne Central,metro,2026-04-03,2026-04-09,2026-04-09,Delivered - Late,On Time,0,On Time,2026-04
+DEL-0135,ORD-0135,CUST-0055,Alice Springs,remote,2026-04-02,2026-04-10,2026-04-09,Delivered,On Time,0,On Time,2026-04
+DEL-0185,ORD-0185,CUST-0069,Wollongong East,regional,2026-03-31,2026-04-10,2026-04-09,Delivered - Late,On Time,0,On Time,2026-04
+DEL-0113,ORD-0113,CUST-0070,Melbourne Central,metro,2026-04-03,2026-04-09,2026-04-09,Delivered - Late,On Time,0,On Time,2026-04
+DEL-0135,ORD-0135,CUST-0055,Alice Springs,remote,2026-04-02,2026-04-10,2026-04-09,Delivered,On Time,0,On Time,2026-04
+DEL-0185,ORD-0185,CUST-0069,Wollongong East,regional,2026-03-31,2026-04-10,2026-04-09,Delivered - Late,On Time,0,On Time,2026-04
+DEL-0179,ORD-0179,CUST-0053,Melbourne Central,metro,2026-03-31,2026-04-10,2026-04-11,Delivered - Late,Late,1,1-3 Days Late,2026-04
+DEL-0179,ORD-0179,CUST-0053,Melbourne Central,metro,2026-03-31,2026-04-10,2026-04-11,Delivered - Late,Late,1,1-3 Days Late,2026-04
+DEL-0179,ORD-0179,CUST-0053,Melbourne Central,metro,2026-03-31,2026-04-10,2026-04-11,Delivered - Late,Late,1,1-3 Days Late,2026-04
+DEL-0179,ORD-0179,CUST-0053,Melbourne Central,metro,2026-03-31,2026-04-10,2026-04-11,Delivered - Late,Late,1,1-3 Days Late,2026-04
+DEL-0179,ORD-0179,CUST-0053,Melbourne Central,metro,2026-03-31,2026-04-10,2026-04-11,Delivered - Late,Late,1,1-3 Days Late,2026-04
+DEL-0162,ORD-0162,CUST-0053,Cairns Far North,regional,2026-04-01,2026-04-05,2026-04-13,Delivered,Late,8,Over 7 Days Late,2026-04
+DEL-0162,ORD-0162,CUST-0053,Cairns Far North,regional,2026-04-01,2026-04-05,2026-04-13,Delivered,Late,8,Over 7 Days Late,2026-04
+DEL-0162,ORD-0162,CUST-0053,Cairns Far North,regional,2026-04-01,2026-04-05,2026-04-13,Delivered,Late,8,Over 7 Days Late,2026-04
+DEL-0027,ORD-0027,CUST-0026,Perth Freight,metro,2026-04-06,2026-04-11,2026-04-13,Delivered,Late,2,1-3 Days Late,2026-04
+DEL-0027,ORD-0027,CUST-0026,Perth Freight,metro,2026-04-06,2026-04-11,2026-04-13,Delivered,Late,2,1-3 Days Late,2026-04
+DEL-0162,ORD-0162,CUST-0053,Cairns Far North,regional,2026-04-01,2026-04-05,2026-04-13,Delivered,Late,8,Over 7 Days Late,2026-04
+DEL-0162,ORD-0162,CUST-0053,Cairns Far North,regional,2026-04-01,2026-04-05,2026-04-13,Delivered,Late,8,Over 7 Days Late,2026-04
+DEL-0027,ORD-0027,CUST-0026,Perth Freight,metro,2026-04-06,2026-04-11,2026-04-13,Delivered,Late,2,1-3 Days Late,2026-04
+DEL-0027,ORD-0027,CUST-0026,Perth Freight,metro,2026-04-06,2026-04-11,2026-04-13,Delivered,Late,2,1-3 Days Late,2026-04
+DEL-0027,ORD-0027,CUST-0026,Perth Freight,metro,2026-04-06,2026-04-11,2026-04-13,Delivered,Late,2,1-3 Days Late,2026-04
+DEL-0081,ORD-0081,CUST-0043,Mount Isa QLD,remote,2026-03-31,2026-04-04,2026-04-14,Delivered,Late,10,Over 7 Days Late,2026-04
+DEL-0081,ORD-0081,CUST-0043,Mount Isa QLD,remote,2026-03-31,2026-04-04,2026-04-14,Delivered,Late,10,Over 7 Days Late,2026-04
+DEL-0081,ORD-0081,CUST-0043,Mount Isa QLD,remote,2026-03-31,2026-04-04,2026-04-14,Delivered,Late,10,Over 7 Days Late,2026-04
+DEL-0081,ORD-0081,CUST-0043,Mount Isa QLD,remote,2026-03-31,2026-04-04,2026-04-14,Delivered,Late,10,Over 7 Days Late,2026-04
+DEL-0081,ORD-0081,CUST-0043,Mount Isa QLD,remote,2026-03-31,2026-04-04,2026-04-14,Delivered,Late,10,Over 7 Days Late,2026-04
+DEL-0104,ORD-0104,CUST-0062,Sydney Metro,metro,2026-04-04,2026-04-11,2026-04-15,Delivered - Late,Late,4,4-7 Days Late,2026-04
+DEL-0032,ORD-0032,CUST-0068,Mount Isa QLD,remote,2026-04-11,2026-04-17,2026-04-15,Delivered,On Time,0,On Time,2026-04
+DEL-0104,ORD-0104,CUST-0062,Sydney Metro,metro,2026-04-04,2026-04-11,2026-04-15,Delivered - Late,Late,4,4-7 Days Late,2026-04
+DEL-0104,ORD-0104,CUST-0062,Sydney Metro,metro,2026-04-04,2026-04-11,2026-04-15,Delivered - Late,Late,4,4-7 Days Late,2026-04
+DEL-0032,ORD-0032,CUST-0068,Mount Isa QLD,remote,2026-04-11,2026-04-17,2026-04-15,Delivered,On Time,0,On Time,2026-04
+DEL-0032,ORD-0032,CUST-0068,Mount Isa QLD,remote,2026-04-11,2026-04-17,2026-04-15,Delivered,On Time,0,On Time,2026-04
+DEL-0022,ORD-0022,CUST-0009,Wollongong East,regional,2026-04-07,2026-04-17,2026-04-15,In Transit,On Time,0,On Time,2026-04
+DEL-0022,ORD-0022,CUST-0009,Wollongong East,regional,2026-04-07,2026-04-17,2026-04-15,In Transit,On Time,0,On Time,2026-04
+DEL-0104,ORD-0104,CUST-0062,Sydney Metro,metro,2026-04-04,2026-04-11,2026-04-15,Delivered - Late,Late,4,4-7 Days Late,2026-04
+DEL-0032,ORD-0032,CUST-0068,Mount Isa QLD,remote,2026-04-11,2026-04-17,2026-04-15,Delivered,On Time,0,On Time,2026-04
+DEL-0022,ORD-0022,CUST-0009,Wollongong East,regional,2026-04-07,2026-04-17,2026-04-15,In Transit,On Time,0,On Time,2026-04
+DEL-0022,ORD-0022,CUST-0009,Wollongong East,regional,2026-04-07,2026-04-17,2026-04-15,In Transit,On Time,0,On Time,2026-04
+DEL-0032,ORD-0032,CUST-0068,Mount Isa QLD,remote,2026-04-11,2026-04-17,2026-04-15,Delivered,On Time,0,On Time,2026-04
+DEL-0104,ORD-0104,CUST-0062,Sydney Metro,metro,2026-04-04,2026-04-11,2026-04-15,Delivered - Late,Late,4,4-7 Days Late,2026-04
+DEL-0022,ORD-0022,CUST-0009,Wollongong East,regional,2026-04-07,2026-04-17,2026-04-15,In Transit,On Time,0,On Time,2026-04
+DEL-0195,ORD-0195,CUST-0089,Newcastle Regional,regional,2026-04-14,2026-04-21,2026-04-16,Delivered - Late,On Time,0,On Time,2026-04
+DEL-0195,ORD-0195,CUST-0089,Newcastle Regional,regional,2026-04-14,2026-04-21,2026-04-16,Delivered - Late,On Time,0,On Time,2026-04
+DEL-0195,ORD-0195,CUST-0089,Newcastle Regional,regional,2026-04-14,2026-04-21,2026-04-16,Delivered - Late,On Time,0,On Time,2026-04
+DEL-0195,ORD-0195,CUST-0089,Newcastle Regional,regional,2026-04-14,2026-04-21,2026-04-16,Delivered - Late,On Time,0,On Time,2026-04
+DEL-0195,ORD-0195,CUST-0089,Newcastle Regional,regional,2026-04-14,2026-04-21,2026-04-16,Delivered - Late,On Time,0,On Time,2026-04
+DEL-0134,ORD-0134,CUST-0085,Broome North West,remote,2026-04-05,2026-04-15,2026-04-17,Delivered - Late,Late,2,1-3 Days Late,2026-04
+DEL-0139,ORD-0139,CUST-0038,Darwin Depot,regional,2026-04-05,2026-04-10,2026-04-17,Delivered,Late,7,4-7 Days Late,2026-04
+DEL-0134,ORD-0134,CUST-0085,Broome North West,remote,2026-04-05,2026-04-15,2026-04-17,Delivered - Late,Late,2,1-3 Days Late,2026-04
+DEL-0139,ORD-0139,CUST-0038,Darwin Depot,regional,2026-04-05,2026-04-10,2026-04-17,Delivered,Late,7,4-7 Days Late,2026-04
+DEL-0134,ORD-0134,CUST-0085,Broome North West,remote,2026-04-05,2026-04-15,2026-04-17,Delivered - Late,Late,2,1-3 Days Late,2026-04
+DEL-0134,ORD-0134,CUST-0085,Broome North West,remote,2026-04-05,2026-04-15,2026-04-17,Delivered - Late,Late,2,1-3 Days Late,2026-04
+DEL-0134,ORD-0134,CUST-0085,Broome North West,remote,2026-04-05,2026-04-15,2026-04-17,Delivered - Late,Late,2,1-3 Days Late,2026-04
+DEL-0139,ORD-0139,CUST-0038,Darwin Depot,regional,2026-04-05,2026-04-10,2026-04-17,Delivered,Late,7,4-7 Days Late,2026-04
+DEL-0139,ORD-0139,CUST-0038,Darwin Depot,regional,2026-04-05,2026-04-10,2026-04-17,Delivered,Late,7,4-7 Days Late,2026-04
+DEL-0139,ORD-0139,CUST-0038,Darwin Depot,regional,2026-04-05,2026-04-10,2026-04-17,Delivered,Late,7,4-7 Days Late,2026-04
+DEL-0050,ORD-0050,CUST-0007,Broome North West,remote,2026-04-16,2026-04-21,2026-04-18,Delivered - Late,On Time,0,On Time,2026-04
+DEL-0050,ORD-0050,CUST-0007,Broome North West,remote,2026-04-16,2026-04-21,2026-04-18,Delivered - Late,On Time,0,On Time,2026-04
+DEL-0123,ORD-0123,CUST-0063,Adelaide Central,metro,2026-04-12,2026-04-20,2026-04-18,Delivered,On Time,0,On Time,2026-04
+DEL-0050,ORD-0050,CUST-0007,Broome North West,remote,2026-04-16,2026-04-21,2026-04-18,Delivered - Late,On Time,0,On Time,2026-04
+DEL-0050,ORD-0050,CUST-0007,Broome North West,remote,2026-04-16,2026-04-21,2026-04-18,Delivered - Late,On Time,0,On Time,2026-04
+DEL-0123,ORD-0123,CUST-0063,Adelaide Central,metro,2026-04-12,2026-04-20,2026-04-18,Delivered,On Time,0,On Time,2026-04
+DEL-0050,ORD-0050,CUST-0007,Broome North West,remote,2026-04-16,2026-04-21,2026-04-18,Delivered - Late,On Time,0,On Time,2026-04
+DEL-0123,ORD-0123,CUST-0063,Adelaide Central,metro,2026-04-12,2026-04-20,2026-04-18,Delivered,On Time,0,On Time,2026-04
+DEL-0123,ORD-0123,CUST-0063,Adelaide Central,metro,2026-04-12,2026-04-20,2026-04-18,Delivered,On Time,0,On Time,2026-04
+DEL-0123,ORD-0123,CUST-0063,Adelaide Central,metro,2026-04-12,2026-04-20,2026-04-18,Delivered,On Time,0,On Time,2026-04
+DEL-0142,ORD-0142,CUST-0074,Townsville North,regional,2026-04-15,2026-04-25,2026-04-19,In Transit,On Time,0,On Time,2026-04
+DEL-0142,ORD-0142,CUST-0074,Townsville North,regional,2026-04-15,2026-04-25,2026-04-19,In Transit,On Time,0,On Time,2026-04
+DEL-0142,ORD-0142,CUST-0074,Townsville North,regional,2026-04-15,2026-04-25,2026-04-19,In Transit,On Time,0,On Time,2026-04
+DEL-0142,ORD-0142,CUST-0074,Townsville North,regional,2026-04-15,2026-04-25,2026-04-19,In Transit,On Time,0,On Time,2026-04
+DEL-0142,ORD-0142,CUST-0074,Townsville North,regional,2026-04-15,2026-04-25,2026-04-19,In Transit,On Time,0,On Time,2026-04
+DEL-0124,ORD-0124,CUST-0059,Perth Freight,metro,2026-04-12,2026-04-17,2026-04-20,Delivered - Late,Late,3,1-3 Days Late,2026-04
+DEL-0173,ORD-0173,CUST-0061,Darwin Depot,regional,2026-04-14,2026-04-19,2026-04-20,Delivered - Late,Late,1,1-3 Days Late,2026-04
+DEL-0040,ORD-0040,CUST-0055,Albury Wodonga,regional,2026-04-15,2026-04-18,2026-04-20,Delivered,Late,2,1-3 Days Late,2026-04
+DEL-0040,ORD-0040,CUST-0055,Albury Wodonga,regional,2026-04-15,2026-04-18,2026-04-20,Delivered,Late,2,1-3 Days Late,2026-04
+DEL-0124,ORD-0124,CUST-0059,Perth Freight,metro,2026-04-12,2026-04-17,2026-04-20,Delivered - Late,Late,3,1-3 Days Late,2026-04
+DEL-0055,ORD-0055,CUST-0083,Townsville North,regional,2026-04-14,2026-04-22,2026-04-20,Delivered,On Time,0,On Time,2026-04
+DEL-0055,ORD-0055,CUST-0083,Townsville North,regional,2026-04-14,2026-04-22,2026-04-20,Delivered,On Time,0,On Time,2026-04
+DEL-0093,ORD-0093,CUST-0023,Kalgoorlie West,remote,2026-04-15,2026-04-18,2026-04-20,Delivered,Late,2,1-3 Days Late,2026-04
+DEL-0093,ORD-0093,CUST-0023,Kalgoorlie West,remote,2026-04-15,2026-04-18,2026-04-20,Delivered,Late,2,1-3 Days Late,2026-04
+DEL-0055,ORD-0055,CUST-0083,Townsville North,regional,2026-04-14,2026-04-22,2026-04-20,Delivered,On Time,0,On Time,2026-04
+DEL-0040,ORD-0040,CUST-0055,Albury Wodonga,regional,2026-04-15,2026-04-18,2026-04-20,Delivered,Late,2,1-3 Days Late,2026-04
+DEL-0124,ORD-0124,CUST-0059,Perth Freight,metro,2026-04-12,2026-04-17,2026-04-20,Delivered - Late,Late,3,1-3 Days Late,2026-04
+DEL-0173,ORD-0173,CUST-0061,Darwin Depot,regional,2026-04-14,2026-04-19,2026-04-20,Delivered - Late,Late,1,1-3 Days Late,2026-04
+DEL-0173,ORD-0173,CUST-0061,Darwin Depot,regional,2026-04-14,2026-04-19,2026-04-20,Delivered - Late,Late,1,1-3 Days Late,2026-04
+DEL-0093,ORD-0093,CUST-0023,Kalgoorlie West,remote,2026-04-15,2026-04-18,2026-04-20,Delivered,Late,2,1-3 Days Late,2026-04
+DEL-0173,ORD-0173,CUST-0061,Darwin Depot,regional,2026-04-14,2026-04-19,2026-04-20,Delivered - Late,Late,1,1-3 Days Late,2026-04
+DEL-0173,ORD-0173,CUST-0061,Darwin Depot,regional,2026-04-14,2026-04-19,2026-04-20,Delivered - Late,Late,1,1-3 Days Late,2026-04
+DEL-0093,ORD-0093,CUST-0023,Kalgoorlie West,remote,2026-04-15,2026-04-18,2026-04-20,Delivered,Late,2,1-3 Days Late,2026-04
+DEL-0040,ORD-0040,CUST-0055,Albury Wodonga,regional,2026-04-15,2026-04-18,2026-04-20,Delivered,Late,2,1-3 Days Late,2026-04
+DEL-0055,ORD-0055,CUST-0083,Townsville North,regional,2026-04-14,2026-04-22,2026-04-20,Delivered,On Time,0,On Time,2026-04
+DEL-0124,ORD-0124,CUST-0059,Perth Freight,metro,2026-04-12,2026-04-17,2026-04-20,Delivered - Late,Late,3,1-3 Days Late,2026-04
+DEL-0055,ORD-0055,CUST-0083,Townsville North,regional,2026-04-14,2026-04-22,2026-04-20,Delivered,On Time,0,On Time,2026-04
+DEL-0040,ORD-0040,CUST-0055,Albury Wodonga,regional,2026-04-15,2026-04-18,2026-04-20,Delivered,Late,2,1-3 Days Late,2026-04
+DEL-0093,ORD-0093,CUST-0023,Kalgoorlie West,remote,2026-04-15,2026-04-18,2026-04-20,Delivered,Late,2,1-3 Days Late,2026-04
+DEL-0124,ORD-0124,CUST-0059,Perth Freight,metro,2026-04-12,2026-04-17,2026-04-20,Delivered - Late,Late,3,1-3 Days Late,2026-04
+DEL-0086,ORD-0086,CUST-0078,Cairns Far North,regional,2026-04-15,2026-04-25,2026-04-21,Delivered,On Time,0,On Time,2026-04
+DEL-0086,ORD-0086,CUST-0078,Cairns Far North,regional,2026-04-15,2026-04-25,2026-04-21,Delivered,On Time,0,On Time,2026-04
+DEL-0020,ORD-0020,CUST-0029,Perth Freight,metro,2026-04-19,2026-04-29,2026-04-21,Delivered - Late,On Time,0,On Time,2026-04
+DEL-0034,ORD-0034,CUST-0084,Geelong South West,regional,2026-04-12,2026-04-22,2026-04-21,Delivered - Late,On Time,0,On Time,2026-04
+DEL-0034,ORD-0034,CUST-0084,Geelong South West,regional,2026-04-12,2026-04-22,2026-04-21,Delivered - Late,On Time,0,On Time,2026-04
+DEL-0020,ORD-0020,CUST-0029,Perth Freight,metro,2026-04-19,2026-04-29,2026-04-21,Delivered - Late,On Time,0,On Time,2026-04
+DEL-0034,ORD-0034,CUST-0084,Geelong South West,regional,2026-04-12,2026-04-22,2026-04-21,Delivered - Late,On Time,0,On Time,2026-04
+DEL-0086,ORD-0086,CUST-0078,Cairns Far North,regional,2026-04-15,2026-04-25,2026-04-21,Delivered,On Time,0,On Time,2026-04
+DEL-0020,ORD-0020,CUST-0029,Perth Freight,metro,2026-04-19,2026-04-29,2026-04-21,Delivered - Late,On Time,0,On Time,2026-04
+DEL-0034,ORD-0034,CUST-0084,Geelong South West,regional,2026-04-12,2026-04-22,2026-04-21,Delivered - Late,On Time,0,On Time,2026-04
+DEL-0086,ORD-0086,CUST-0078,Cairns Far North,regional,2026-04-15,2026-04-25,2026-04-21,Delivered,On Time,0,On Time,2026-04
+DEL-0086,ORD-0086,CUST-0078,Cairns Far North,regional,2026-04-15,2026-04-25,2026-04-21,Delivered,On Time,0,On Time,2026-04
+DEL-0020,ORD-0020,CUST-0029,Perth Freight,metro,2026-04-19,2026-04-29,2026-04-21,Delivered - Late,On Time,0,On Time,2026-04
+DEL-0034,ORD-0034,CUST-0084,Geelong South West,regional,2026-04-12,2026-04-22,2026-04-21,Delivered - Late,On Time,0,On Time,2026-04
+DEL-0020,ORD-0020,CUST-0029,Perth Freight,metro,2026-04-19,2026-04-29,2026-04-21,Delivered - Late,On Time,0,On Time,2026-04
+DEL-0129,ORD-0129,CUST-0042,Hobart Terminal,metro,2026-04-17,2026-04-23,2026-04-22,Delivered,On Time,0,On Time,2026-04
+DEL-0129,ORD-0129,CUST-0042,Hobart Terminal,metro,2026-04-17,2026-04-23,2026-04-22,Delivered,On Time,0,On Time,2026-04
+DEL-0098,ORD-0098,CUST-0100,Kalgoorlie West,remote,2026-04-17,2026-04-23,2026-04-22,Delivered - Late,On Time,0,On Time,2026-04
+DEL-0098,ORD-0098,CUST-0100,Kalgoorlie West,remote,2026-04-17,2026-04-23,2026-04-22,Delivered - Late,On Time,0,On Time,2026-04
+DEL-0098,ORD-0098,CUST-0100,Kalgoorlie West,remote,2026-04-17,2026-04-23,2026-04-22,Delivered - Late,On Time,0,On Time,2026-04
+DEL-0129,ORD-0129,CUST-0042,Hobart Terminal,metro,2026-04-17,2026-04-23,2026-04-22,Delivered,On Time,0,On Time,2026-04
+DEL-0053,ORD-0053,CUST-0080,Brisbane Hub,metro,2026-04-10,2026-04-18,2026-04-22,Delivered,Late,4,4-7 Days Late,2026-04
+DEL-0129,ORD-0129,CUST-0042,Hobart Terminal,metro,2026-04-17,2026-04-23,2026-04-22,Delivered,On Time,0,On Time,2026-04
+DEL-0098,ORD-0098,CUST-0100,Kalgoorlie West,remote,2026-04-17,2026-04-23,2026-04-22,Delivered - Late,On Time,0,On Time,2026-04
+DEL-0053,ORD-0053,CUST-0080,Brisbane Hub,metro,2026-04-10,2026-04-18,2026-04-22,Delivered,Late,4,4-7 Days Late,2026-04
+DEL-0053,ORD-0053,CUST-0080,Brisbane Hub,metro,2026-04-10,2026-04-18,2026-04-22,Delivered,Late,4,4-7 Days Late,2026-04
+DEL-0098,ORD-0098,CUST-0100,Kalgoorlie West,remote,2026-04-17,2026-04-23,2026-04-22,Delivered - Late,On Time,0,On Time,2026-04
+DEL-0053,ORD-0053,CUST-0080,Brisbane Hub,metro,2026-04-10,2026-04-18,2026-04-22,Delivered,Late,4,4-7 Days Late,2026-04
+DEL-0129,ORD-0129,CUST-0042,Hobart Terminal,metro,2026-04-17,2026-04-23,2026-04-22,Delivered,On Time,0,On Time,2026-04
+DEL-0053,ORD-0053,CUST-0080,Brisbane Hub,metro,2026-04-10,2026-04-18,2026-04-22,Delivered,Late,4,4-7 Days Late,2026-04
+DEL-0160,ORD-0160,CUST-0097,Hobart Terminal,metro,2026-04-15,2026-04-25,2026-04-24,Delivered - Late,On Time,0,On Time,2026-04
+DEL-0160,ORD-0160,CUST-0097,Hobart Terminal,metro,2026-04-15,2026-04-25,2026-04-24,Delivered - Late,On Time,0,On Time,2026-04
+DEL-0160,ORD-0160,CUST-0097,Hobart Terminal,metro,2026-04-15,2026-04-25,2026-04-24,Delivered - Late,On Time,0,On Time,2026-04
+DEL-0160,ORD-0160,CUST-0097,Hobart Terminal,metro,2026-04-15,2026-04-25,2026-04-24,Delivered - Late,On Time,0,On Time,2026-04
+DEL-0160,ORD-0160,CUST-0097,Hobart Terminal,metro,2026-04-15,2026-04-25,2026-04-24,Delivered - Late,On Time,0,On Time,2026-04
+DEL-0008,ORD-0008,CUST-0006,Bendigo Central,regional,2026-04-22,2026-04-26,2026-04-25,Delivered - Late,On Time,0,On Time,2026-04
+DEL-0192,ORD-0192,CUST-0019,Darwin Depot,regional,2026-04-14,2026-04-21,2026-04-25,Delivered - Late,Late,4,4-7 Days Late,2026-04
+DEL-0192,ORD-0192,CUST-0019,Darwin Depot,regional,2026-04-14,2026-04-21,2026-04-25,Delivered - Late,Late,4,4-7 Days Late,2026-04
+DEL-0192,ORD-0192,CUST-0019,Darwin Depot,regional,2026-04-14,2026-04-21,2026-04-25,Delivered - Late,Late,4,4-7 Days Late,2026-04
+DEL-0008,ORD-0008,CUST-0006,Bendigo Central,regional,2026-04-22,2026-04-26,2026-04-25,Delivered - Late,On Time,0,On Time,2026-04
+DEL-0008,ORD-0008,CUST-0006,Bendigo Central,regional,2026-04-22,2026-04-26,2026-04-25,Delivered - Late,On Time,0,On Time,2026-04
+DEL-0192,ORD-0192,CUST-0019,Darwin Depot,regional,2026-04-14,2026-04-21,2026-04-25,Delivered - Late,Late,4,4-7 Days Late,2026-04
+DEL-0192,ORD-0192,CUST-0019,Darwin Depot,regional,2026-04-14,2026-04-21,2026-04-25,Delivered - Late,Late,4,4-7 Days Late,2026-04
+DEL-0008,ORD-0008,CUST-0006,Bendigo Central,regional,2026-04-22,2026-04-26,2026-04-25,Delivered - Late,On Time,0,On Time,2026-04
+DEL-0008,ORD-0008,CUST-0006,Bendigo Central,regional,2026-04-22,2026-04-26,2026-04-25,Delivered - Late,On Time,0,On Time,2026-04
+DEL-0182,ORD-0182,CUST-0057,Adelaide Central,metro,2026-04-21,2026-05-01,2026-04-26,Delivered,On Time,0,On Time,2026-04
+DEL-0182,ORD-0182,CUST-0057,Adelaide Central,metro,2026-04-21,2026-05-01,2026-04-26,Delivered,On Time,0,On Time,2026-04
+DEL-0182,ORD-0182,CUST-0057,Adelaide Central,metro,2026-04-21,2026-05-01,2026-04-26,Delivered,On Time,0,On Time,2026-04
+DEL-0182,ORD-0182,CUST-0057,Adelaide Central,metro,2026-04-21,2026-05-01,2026-04-26,Delivered,On Time,0,On Time,2026-04
+DEL-0182,ORD-0182,CUST-0057,Adelaide Central,metro,2026-04-21,2026-05-01,2026-04-26,Delivered,On Time,0,On Time,2026-04
+DEL-0118,ORD-0118,CUST-0040,Adelaide Central,metro,2026-04-26,2026-04-29,2026-04-28,Delivered - Late,On Time,0,On Time,2026-04
+DEL-0118,ORD-0118,CUST-0040,Adelaide Central,metro,2026-04-26,2026-04-29,2026-04-28,Delivered - Late,On Time,0,On Time,2026-04
+DEL-0065,ORD-0065,CUST-0071,Albury Wodonga,regional,2026-04-24,2026-04-27,2026-04-28,Delivered - Late,Late,1,1-3 Days Late,2026-04
+DEL-0065,ORD-0065,CUST-0071,Albury Wodonga,regional,2026-04-24,2026-04-27,2026-04-28,Delivered - Late,Late,1,1-3 Days Late,2026-04
+DEL-0118,ORD-0118,CUST-0040,Adelaide Central,metro,2026-04-26,2026-04-29,2026-04-28,Delivered - Late,On Time,0,On Time,2026-04
+DEL-0065,ORD-0065,CUST-0071,Albury Wodonga,regional,2026-04-24,2026-04-27,2026-04-28,Delivered - Late,Late,1,1-3 Days Late,2026-04
+DEL-0065,ORD-0065,CUST-0071,Albury Wodonga,regional,2026-04-24,2026-04-27,2026-04-28,Delivered - Late,Late,1,1-3 Days Late,2026-04
+DEL-0065,ORD-0065,CUST-0071,Albury Wodonga,regional,2026-04-24,2026-04-27,2026-04-28,Delivered - Late,Late,1,1-3 Days Late,2026-04
+DEL-0118,ORD-0118,CUST-0040,Adelaide Central,metro,2026-04-26,2026-04-29,2026-04-28,Delivered - Late,On Time,0,On Time,2026-04
+DEL-0118,ORD-0118,CUST-0040,Adelaide Central,metro,2026-04-26,2026-04-29,2026-04-28,Delivered - Late,On Time,0,On Time,2026-04
+DEL-0146,ORD-0146,CUST-0054,Mount Isa QLD,remote,2026-04-27,2026-05-03,2026-04-29,Delivered - Late,On Time,0,On Time,2026-04
+DEL-0146,ORD-0146,CUST-0054,Mount Isa QLD,remote,2026-04-27,2026-05-03,2026-04-29,Delivered - Late,On Time,0,On Time,2026-04
+DEL-0146,ORD-0146,CUST-0054,Mount Isa QLD,remote,2026-04-27,2026-05-03,2026-04-29,Delivered - Late,On Time,0,On Time,2026-04
+DEL-0146,ORD-0146,CUST-0054,Mount Isa QLD,remote,2026-04-27,2026-05-03,2026-04-29,Delivered - Late,On Time,0,On Time,2026-04
+DEL-0146,ORD-0146,CUST-0054,Mount Isa QLD,remote,2026-04-27,2026-05-03,2026-04-29,Delivered - Late,On Time,0,On Time,2026-04
+DEL-0176,ORD-0176,CUST-0039,Broome North West,remote,2026-04-26,2026-05-06,2026-04-30,Delivered,On Time,0,On Time,2026-04
+DEL-0049,ORD-0049,CUST-0028,Melbourne Central,metro,2026-04-26,2026-04-29,2026-04-30,Delivered,Late,1,1-3 Days Late,2026-04
+DEL-0176,ORD-0176,CUST-0039,Broome North West,remote,2026-04-26,2026-05-06,2026-04-30,Delivered,On Time,0,On Time,2026-04
+DEL-0176,ORD-0176,CUST-0039,Broome North West,remote,2026-04-26,2026-05-06,2026-04-30,Delivered,On Time,0,On Time,2026-04
+DEL-0062,ORD-0062,CUST-0088,Newcastle Regional,regional,2026-04-19,2026-04-29,2026-04-30,In Transit,Late,1,1-3 Days Late,2026-04
+DEL-0181,ORD-0181,CUST-0017,Kalgoorlie West,remote,2026-04-27,2026-05-05,2026-04-30,In Transit,On Time,0,On Time,2026-04
+DEL-0049,ORD-0049,CUST-0028,Melbourne Central,metro,2026-04-26,2026-04-29,2026-04-30,Delivered,Late,1,1-3 Days Late,2026-04
+DEL-0176,ORD-0176,CUST-0039,Broome North West,remote,2026-04-26,2026-05-06,2026-04-30,Delivered,On Time,0,On Time,2026-04
+DEL-0049,ORD-0049,CUST-0028,Melbourne Central,metro,2026-04-26,2026-04-29,2026-04-30,Delivered,Late,1,1-3 Days Late,2026-04
+DEL-0062,ORD-0062,CUST-0088,Newcastle Regional,regional,2026-04-19,2026-04-29,2026-04-30,In Transit,Late,1,1-3 Days Late,2026-04
+DEL-0181,ORD-0181,CUST-0017,Kalgoorlie West,remote,2026-04-27,2026-05-05,2026-04-30,In Transit,On Time,0,On Time,2026-04
+DEL-0062,ORD-0062,CUST-0088,Newcastle Regional,regional,2026-04-19,2026-04-29,2026-04-30,In Transit,Late,1,1-3 Days Late,2026-04
+DEL-0181,ORD-0181,CUST-0017,Kalgoorlie West,remote,2026-04-27,2026-05-05,2026-04-30,In Transit,On Time,0,On Time,2026-04
+DEL-0049,ORD-0049,CUST-0028,Melbourne Central,metro,2026-04-26,2026-04-29,2026-04-30,Delivered,Late,1,1-3 Days Late,2026-04
+DEL-0181,ORD-0181,CUST-0017,Kalgoorlie West,remote,2026-04-27,2026-05-05,2026-04-30,In Transit,On Time,0,On Time,2026-04
+DEL-0062,ORD-0062,CUST-0088,Newcastle Regional,regional,2026-04-19,2026-04-29,2026-04-30,In Transit,Late,1,1-3 Days Late,2026-04
+DEL-0049,ORD-0049,CUST-0028,Melbourne Central,metro,2026-04-26,2026-04-29,2026-04-30,Delivered,Late,1,1-3 Days Late,2026-04
+DEL-0176,ORD-0176,CUST-0039,Broome North West,remote,2026-04-26,2026-05-06,2026-04-30,Delivered,On Time,0,On Time,2026-04
+DEL-0062,ORD-0062,CUST-0088,Newcastle Regional,regional,2026-04-19,2026-04-29,2026-04-30,In Transit,Late,1,1-3 Days Late,2026-04
+DEL-0181,ORD-0181,CUST-0017,Kalgoorlie West,remote,2026-04-27,2026-05-05,2026-04-30,In Transit,On Time,0,On Time,2026-04
+DEL-0078,ORD-0078,CUST-0041,Albury Wodonga,regional,2026-04-28,2026-05-02,2026-05-01,Delivered - Late,On Time,0,On Time,2026-05
+DEL-0167,ORD-0167,CUST-0097,Mackay North,regional,2026-04-30,2026-05-10,2026-05-01,Delivered,On Time,0,On Time,2026-05
+DEL-0170,ORD-0170,CUST-0071,Sydney Metro,metro,2026-04-23,2026-05-02,2026-05-01,Delivered,On Time,0,On Time,2026-05
+DEL-0170,ORD-0170,CUST-0071,Sydney Metro,metro,2026-04-23,2026-05-02,2026-05-01,Delivered,On Time,0,On Time,2026-05
+DEL-0167,ORD-0167,CUST-0097,Mackay North,regional,2026-04-30,2026-05-10,2026-05-01,Delivered,On Time,0,On Time,2026-05
+DEL-0028,ORD-0028,CUST-0068,Sydney Metro,metro,2026-04-28,2026-05-06,2026-05-01,Delivered,On Time,0,On Time,2026-05
+DEL-0078,ORD-0078,CUST-0041,Albury Wodonga,regional,2026-04-28,2026-05-02,2026-05-01,Delivered - Late,On Time,0,On Time,2026-05
+DEL-0028,ORD-0028,CUST-0068,Sydney Metro,metro,2026-04-28,2026-05-06,2026-05-01,Delivered,On Time,0,On Time,2026-05
+DEL-0078,ORD-0078,CUST-0041,Albury Wodonga,regional,2026-04-28,2026-05-02,2026-05-01,Delivered - Late,On Time,0,On Time,2026-05
+DEL-0170,ORD-0170,CUST-0071,Sydney Metro,metro,2026-04-23,2026-05-02,2026-05-01,Delivered,On Time,0,On Time,2026-05
+DEL-0167,ORD-0167,CUST-0097,Mackay North,regional,2026-04-30,2026-05-10,2026-05-01,Delivered,On Time,0,On Time,2026-05
+DEL-0078,ORD-0078,CUST-0041,Albury Wodonga,regional,2026-04-28,2026-05-02,2026-05-01,Delivered - Late,On Time,0,On Time,2026-05
+DEL-0170,ORD-0170,CUST-0071,Sydney Metro,metro,2026-04-23,2026-05-02,2026-05-01,Delivered,On Time,0,On Time,2026-05
+DEL-0167,ORD-0167,CUST-0097,Mackay North,regional,2026-04-30,2026-05-10,2026-05-01,Delivered,On Time,0,On Time,2026-05
+DEL-0167,ORD-0167,CUST-0097,Mackay North,regional,2026-04-30,2026-05-10,2026-05-01,Delivered,On Time,0,On Time,2026-05
+DEL-0170,ORD-0170,CUST-0071,Sydney Metro,metro,2026-04-23,2026-05-02,2026-05-01,Delivered,On Time,0,On Time,2026-05
+DEL-0028,ORD-0028,CUST-0068,Sydney Metro,metro,2026-04-28,2026-05-06,2026-05-01,Delivered,On Time,0,On Time,2026-05
+DEL-0028,ORD-0028,CUST-0068,Sydney Metro,metro,2026-04-28,2026-05-06,2026-05-01,Delivered,On Time,0,On Time,2026-05
+DEL-0078,ORD-0078,CUST-0041,Albury Wodonga,regional,2026-04-28,2026-05-02,2026-05-01,Delivered - Late,On Time,0,On Time,2026-05
+DEL-0028,ORD-0028,CUST-0068,Sydney Metro,metro,2026-04-28,2026-05-06,2026-05-01,Delivered,On Time,0,On Time,2026-05
+DEL-0013,ORD-0013,CUST-0035,Brisbane Hub,metro,2026-04-29,2026-05-04,2026-05-02,Delivered,On Time,0,On Time,2026-05
+DEL-0066,ORD-0066,CUST-0089,Perth Freight,metro,2026-04-22,2026-04-25,2026-05-02,Delivered,Late,7,4-7 Days Late,2026-05
+DEL-0090,ORD-0090,CUST-0032,Mackay North,regional,2026-04-29,2026-05-03,2026-05-02,Delivered - Late,On Time,0,On Time,2026-05
+DEL-0090,ORD-0090,CUST-0032,Mackay North,regional,2026-04-29,2026-05-03,2026-05-02,Delivered - Late,On Time,0,On Time,2026-05
+DEL-0066,ORD-0066,CUST-0089,Perth Freight,metro,2026-04-22,2026-04-25,2026-05-02,Delivered,Late,7,4-7 Days Late,2026-05
+DEL-0013,ORD-0013,CUST-0035,Brisbane Hub,metro,2026-04-29,2026-05-04,2026-05-02,Delivered,On Time,0,On Time,2026-05
+DEL-0013,ORD-0013,CUST-0035,Brisbane Hub,metro,2026-04-29,2026-05-04,2026-05-02,Delivered,On Time,0,On Time,2026-05
+DEL-0013,ORD-0013,CUST-0035,Brisbane Hub,metro,2026-04-29,2026-05-04,2026-05-02,Delivered,On Time,0,On Time,2026-05
+DEL-0066,ORD-0066,CUST-0089,Perth Freight,metro,2026-04-22,2026-04-25,2026-05-02,Delivered,Late,7,4-7 Days Late,2026-05
+DEL-0090,ORD-0090,CUST-0032,Mackay North,regional,2026-04-29,2026-05-03,2026-05-02,Delivered - Late,On Time,0,On Time,2026-05
+DEL-0090,ORD-0090,CUST-0032,Mackay North,regional,2026-04-29,2026-05-03,2026-05-02,Delivered - Late,On Time,0,On Time,2026-05
+DEL-0013,ORD-0013,CUST-0035,Brisbane Hub,metro,2026-04-29,2026-05-04,2026-05-02,Delivered,On Time,0,On Time,2026-05
+DEL-0066,ORD-0066,CUST-0089,Perth Freight,metro,2026-04-22,2026-04-25,2026-05-02,Delivered,Late,7,4-7 Days Late,2026-05
+DEL-0066,ORD-0066,CUST-0089,Perth Freight,metro,2026-04-22,2026-04-25,2026-05-02,Delivered,Late,7,4-7 Days Late,2026-05
+DEL-0090,ORD-0090,CUST-0032,Mackay North,regional,2026-04-29,2026-05-03,2026-05-02,Delivered - Late,On Time,0,On Time,2026-05
+DEL-0061,ORD-0061,CUST-0035,Townsville North,regional,2026-04-28,2026-05-04,2026-05-03,Delivered - Late,On Time,0,On Time,2026-05
+DEL-0178,ORD-0178,CUST-0025,Darwin Depot,regional,2026-04-25,2026-05-04,2026-05-03,Delivered - Late,On Time,0,On Time,2026-05
+DEL-0178,ORD-0178,CUST-0025,Darwin Depot,regional,2026-04-25,2026-05-04,2026-05-03,Delivered - Late,On Time,0,On Time,2026-05
+DEL-0061,ORD-0061,CUST-0035,Townsville North,regional,2026-04-28,2026-05-04,2026-05-03,Delivered - Late,On Time,0,On Time,2026-05
+DEL-0178,ORD-0178,CUST-0025,Darwin Depot,regional,2026-04-25,2026-05-04,2026-05-03,Delivered - Late,On Time,0,On Time,2026-05
+DEL-0061,ORD-0061,CUST-0035,Townsville North,regional,2026-04-28,2026-05-04,2026-05-03,Delivered - Late,On Time,0,On Time,2026-05
+DEL-0178,ORD-0178,CUST-0025,Darwin Depot,regional,2026-04-25,2026-05-04,2026-05-03,Delivered - Late,On Time,0,On Time,2026-05
+DEL-0061,ORD-0061,CUST-0035,Townsville North,regional,2026-04-28,2026-05-04,2026-05-03,Delivered - Late,On Time,0,On Time,2026-05
+DEL-0061,ORD-0061,CUST-0035,Townsville North,regional,2026-04-28,2026-05-04,2026-05-03,Delivered - Late,On Time,0,On Time,2026-05
+DEL-0178,ORD-0178,CUST-0025,Darwin Depot,regional,2026-04-25,2026-05-04,2026-05-03,Delivered - Late,On Time,0,On Time,2026-05
+DEL-0161,ORD-0161,CUST-0075,Albury Wodonga,regional,2026-05-01,2026-05-11,2026-05-04,In Transit,On Time,0,On Time,2026-05
+DEL-0141,ORD-0141,CUST-0090,Perth Freight,metro,2026-05-01,2026-05-11,2026-05-04,In Transit,On Time,0,On Time,2026-05
+DEL-0141,ORD-0141,CUST-0090,Perth Freight,metro,2026-05-01,2026-05-11,2026-05-04,In Transit,On Time,0,On Time,2026-05
+DEL-0141,ORD-0141,CUST-0090,Perth Freight,metro,2026-05-01,2026-05-11,2026-05-04,In Transit,On Time,0,On Time,2026-05
+DEL-0161,ORD-0161,CUST-0075,Albury Wodonga,regional,2026-05-01,2026-05-11,2026-05-04,In Transit,On Time,0,On Time,2026-05
+DEL-0161,ORD-0161,CUST-0075,Albury Wodonga,regional,2026-05-01,2026-05-11,2026-05-04,In Transit,On Time,0,On Time,2026-05
+DEL-0161,ORD-0161,CUST-0075,Albury Wodonga,regional,2026-05-01,2026-05-11,2026-05-04,In Transit,On Time,0,On Time,2026-05
+DEL-0141,ORD-0141,CUST-0090,Perth Freight,metro,2026-05-01,2026-05-11,2026-05-04,In Transit,On Time,0,On Time,2026-05
+DEL-0141,ORD-0141,CUST-0090,Perth Freight,metro,2026-05-01,2026-05-11,2026-05-04,In Transit,On Time,0,On Time,2026-05
+DEL-0161,ORD-0161,CUST-0075,Albury Wodonga,regional,2026-05-01,2026-05-11,2026-05-04,In Transit,On Time,0,On Time,2026-05
+DEL-0082,ORD-0082,CUST-0065,Townsville North,regional,2026-05-04,2026-05-13,2026-05-05,Delivered,On Time,0,On Time,2026-05
+DEL-0082,ORD-0082,CUST-0065,Townsville North,regional,2026-05-04,2026-05-13,2026-05-05,Delivered,On Time,0,On Time,2026-05
+DEL-0082,ORD-0082,CUST-0065,Townsville North,regional,2026-05-04,2026-05-13,2026-05-05,Delivered,On Time,0,On Time,2026-05
+DEL-0125,ORD-0125,CUST-0084,Newcastle Regional,regional,2026-04-29,2026-05-09,2026-05-05,Delivered - Late,On Time,0,On Time,2026-05
+DEL-0125,ORD-0125,CUST-0084,Newcastle Regional,regional,2026-04-29,2026-05-09,2026-05-05,Delivered - Late,On Time,0,On Time,2026-05
+DEL-0125,ORD-0125,CUST-0084,Newcastle Regional,regional,2026-04-29,2026-05-09,2026-05-05,Delivered - Late,On Time,0,On Time,2026-05
+DEL-0125,ORD-0125,CUST-0084,Newcastle Regional,regional,2026-04-29,2026-05-09,2026-05-05,Delivered - Late,On Time,0,On Time,2026-05
+DEL-0082,ORD-0082,CUST-0065,Townsville North,regional,2026-05-04,2026-05-13,2026-05-05,Delivered,On Time,0,On Time,2026-05
+DEL-0125,ORD-0125,CUST-0084,Newcastle Regional,regional,2026-04-29,2026-05-09,2026-05-05,Delivered - Late,On Time,0,On Time,2026-05
+DEL-0082,ORD-0082,CUST-0065,Townsville North,regional,2026-05-04,2026-05-13,2026-05-05,Delivered,On Time,0,On Time,2026-05
+DEL-0155,ORD-0155,CUST-0022,Townsville North,regional,2026-04-27,2026-05-04,2026-05-06,Delivered,Late,2,1-3 Days Late,2026-05
+DEL-0132,ORD-0132,CUST-0031,Mackay North,regional,2026-05-02,2026-05-12,2026-05-06,Delivered,On Time,0,On Time,2026-05
+DEL-0132,ORD-0132,CUST-0031,Mackay North,regional,2026-05-02,2026-05-12,2026-05-06,Delivered,On Time,0,On Time,2026-05
+DEL-0010,ORD-0010,CUST-0009,Melbourne Central,metro,2026-05-04,2026-05-10,2026-05-06,Delivered - Late,On Time,0,On Time,2026-05
+DEL-0155,ORD-0155,CUST-0022,Townsville North,regional,2026-04-27,2026-05-04,2026-05-06,Delivered,Late,2,1-3 Days Late,2026-05
+DEL-0010,ORD-0010,CUST-0009,Melbourne Central,metro,2026-05-04,2026-05-10,2026-05-06,Delivered - Late,On Time,0,On Time,2026-05
+DEL-0064,ORD-0064,CUST-0043,Perth Freight,metro,2026-05-01,2026-05-08,2026-05-06,Delivered - Late,On Time,0,On Time,2026-05
+DEL-0064,ORD-0064,CUST-0043,Perth Freight,metro,2026-05-01,2026-05-08,2026-05-06,Delivered - Late,On Time,0,On Time,2026-05
+DEL-0064,ORD-0064,CUST-0043,Perth Freight,metro,2026-05-01,2026-05-08,2026-05-06,Delivered - Late,On Time,0,On Time,2026-05
+DEL-0010,ORD-0010,CUST-0009,Melbourne Central,metro,2026-05-04,2026-05-10,2026-05-06,Delivered - Late,On Time,0,On Time,2026-05
+DEL-0155,ORD-0155,CUST-0022,Townsville North,regional,2026-04-27,2026-05-04,2026-05-06,Delivered,Late,2,1-3 Days Late,2026-05
+DEL-0064,ORD-0064,CUST-0043,Perth Freight,metro,2026-05-01,2026-05-08,2026-05-06,Delivered - Late,On Time,0,On Time,2026-05
+DEL-0155,ORD-0155,CUST-0022,Townsville North,regional,2026-04-27,2026-05-04,2026-05-06,Delivered,Late,2,1-3 Days Late,2026-05
+DEL-0132,ORD-0132,CUST-0031,Mackay North,regional,2026-05-02,2026-05-12,2026-05-06,Delivered,On Time,0,On Time,2026-05
+DEL-0155,ORD-0155,CUST-0022,Townsville North,regional,2026-04-27,2026-05-04,2026-05-06,Delivered,Late,2,1-3 Days Late,2026-05
+DEL-0010,ORD-0010,CUST-0009,Melbourne Central,metro,2026-05-04,2026-05-10,2026-05-06,Delivered - Late,On Time,0,On Time,2026-05
+DEL-0132,ORD-0132,CUST-0031,Mackay North,regional,2026-05-02,2026-05-12,2026-05-06,Delivered,On Time,0,On Time,2026-05
+DEL-0132,ORD-0132,CUST-0031,Mackay North,regional,2026-05-02,2026-05-12,2026-05-06,Delivered,On Time,0,On Time,2026-05
+DEL-0010,ORD-0010,CUST-0009,Melbourne Central,metro,2026-05-04,2026-05-10,2026-05-06,Delivered - Late,On Time,0,On Time,2026-05
+DEL-0064,ORD-0064,CUST-0043,Perth Freight,metro,2026-05-01,2026-05-08,2026-05-06,Delivered - Late,On Time,0,On Time,2026-05
+DEL-0056,ORD-0056,CUST-0002,Bendigo Central,regional,2026-04-30,2026-05-04,2026-05-07,Delivered - Late,Late,3,1-3 Days Late,2026-05
+DEL-0117,ORD-0117,CUST-0048,Hobart Terminal,metro,2026-04-28,2026-05-02,2026-05-07,Delivered,Late,5,4-7 Days Late,2026-05
+DEL-0084,ORD-0084,CUST-0049,Hobart Terminal,metro,2026-04-29,2026-05-06,2026-05-07,Delivered - Late,Late,1,1-3 Days Late,2026-05
+DEL-0084,ORD-0084,CUST-0049,Hobart Terminal,metro,2026-04-29,2026-05-06,2026-05-07,Delivered - Late,Late,1,1-3 Days Late,2026-05
+DEL-0056,ORD-0056,CUST-0002,Bendigo Central,regional,2026-04-30,2026-05-04,2026-05-07,Delivered - Late,Late,3,1-3 Days Late,2026-05
+DEL-0063,ORD-0063,CUST-0007,Brisbane Hub,metro,2026-05-01,2026-05-10,2026-05-07,Delivered,On Time,0,On Time,2026-05
+DEL-0063,ORD-0063,CUST-0007,Brisbane Hub,metro,2026-05-01,2026-05-10,2026-05-07,Delivered,On Time,0,On Time,2026-05
+DEL-0117,ORD-0117,CUST-0048,Hobart Terminal,metro,2026-04-28,2026-05-02,2026-05-07,Delivered,Late,5,4-7 Days Late,2026-05
+DEL-0117,ORD-0117,CUST-0048,Hobart Terminal,metro,2026-04-28,2026-05-02,2026-05-07,Delivered,Late,5,4-7 Days Late,2026-05
+DEL-0063,ORD-0063,CUST-0007,Brisbane Hub,metro,2026-05-01,2026-05-10,2026-05-07,Delivered,On Time,0,On Time,2026-05
+DEL-0084,ORD-0084,CUST-0049,Hobart Terminal,metro,2026-04-29,2026-05-06,2026-05-07,Delivered - Late,Late,1,1-3 Days Late,2026-05
+DEL-0056,ORD-0056,CUST-0002,Bendigo Central,regional,2026-04-30,2026-05-04,2026-05-07,Delivered - Late,Late,3,1-3 Days Late,2026-05
+DEL-0117,ORD-0117,CUST-0048,Hobart Terminal,metro,2026-04-28,2026-05-02,2026-05-07,Delivered,Late,5,4-7 Days Late,2026-05
+DEL-0084,ORD-0084,CUST-0049,Hobart Terminal,metro,2026-04-29,2026-05-06,2026-05-07,Delivered - Late,Late,1,1-3 Days Late,2026-05
+DEL-0063,ORD-0063,CUST-0007,Brisbane Hub,metro,2026-05-01,2026-05-10,2026-05-07,Delivered,On Time,0,On Time,2026-05
+DEL-0063,ORD-0063,CUST-0007,Brisbane Hub,metro,2026-05-01,2026-05-10,2026-05-07,Delivered,On Time,0,On Time,2026-05
+DEL-0117,ORD-0117,CUST-0048,Hobart Terminal,metro,2026-04-28,2026-05-02,2026-05-07,Delivered,Late,5,4-7 Days Late,2026-05
+DEL-0056,ORD-0056,CUST-0002,Bendigo Central,regional,2026-04-30,2026-05-04,2026-05-07,Delivered - Late,Late,3,1-3 Days Late,2026-05
+DEL-0084,ORD-0084,CUST-0049,Hobart Terminal,metro,2026-04-29,2026-05-06,2026-05-07,Delivered - Late,Late,1,1-3 Days Late,2026-05
+DEL-0056,ORD-0056,CUST-0002,Bendigo Central,regional,2026-04-30,2026-05-04,2026-05-07,Delivered - Late,Late,3,1-3 Days Late,2026-05
+DEL-0149,ORD-0149,CUST-0028,Newcastle Regional,regional,2026-05-04,2026-05-08,2026-05-08,In Transit,On Time,0,On Time,2026-05
+DEL-0149,ORD-0149,CUST-0028,Newcastle Regional,regional,2026-05-04,2026-05-08,2026-05-08,In Transit,On Time,0,On Time,2026-05
+DEL-0149,ORD-0149,CUST-0028,Newcastle Regional,regional,2026-05-04,2026-05-08,2026-05-08,In Transit,On Time,0,On Time,2026-05
+DEL-0149,ORD-0149,CUST-0028,Newcastle Regional,regional,2026-05-04,2026-05-08,2026-05-08,In Transit,On Time,0,On Time,2026-05
+DEL-0149,ORD-0149,CUST-0028,Newcastle Regional,regional,2026-05-04,2026-05-08,2026-05-08,In Transit,On Time,0,On Time,2026-05
+DEL-0109,ORD-0109,CUST-0004,Brisbane Hub,metro,2026-05-02,2026-05-11,2026-05-09,Delivered - Late,On Time,0,On Time,2026-05
+DEL-0109,ORD-0109,CUST-0004,Brisbane Hub,metro,2026-05-02,2026-05-11,2026-05-09,Delivered - Late,On Time,0,On Time,2026-05
+DEL-0109,ORD-0109,CUST-0004,Brisbane Hub,metro,2026-05-02,2026-05-11,2026-05-09,Delivered - Late,On Time,0,On Time,2026-05
+DEL-0153,ORD-0153,CUST-0081,Broome North West,remote,2026-05-04,2026-05-10,2026-05-09,Delivered - Late,On Time,0,On Time,2026-05
+DEL-0109,ORD-0109,CUST-0004,Brisbane Hub,metro,2026-05-02,2026-05-11,2026-05-09,Delivered - Late,On Time,0,On Time,2026-05
+DEL-0109,ORD-0109,CUST-0004,Brisbane Hub,metro,2026-05-02,2026-05-11,2026-05-09,Delivered - Late,On Time,0,On Time,2026-05
+DEL-0153,ORD-0153,CUST-0081,Broome North West,remote,2026-05-04,2026-05-10,2026-05-09,Delivered - Late,On Time,0,On Time,2026-05
+DEL-0153,ORD-0153,CUST-0081,Broome North West,remote,2026-05-04,2026-05-10,2026-05-09,Delivered - Late,On Time,0,On Time,2026-05
+DEL-0153,ORD-0153,CUST-0081,Broome North West,remote,2026-05-04,2026-05-10,2026-05-09,Delivered - Late,On Time,0,On Time,2026-05
+DEL-0153,ORD-0153,CUST-0081,Broome North West,remote,2026-05-04,2026-05-10,2026-05-09,Delivered - Late,On Time,0,On Time,2026-05
+DEL-0180,ORD-0180,CUST-0049,Wollongong East,regional,2026-05-04,2026-05-09,2026-05-10,In Transit,Late,1,1-3 Days Late,2026-05
+DEL-0103,ORD-0103,CUST-0099,Broome North West,remote,2026-05-07,2026-05-10,2026-05-10,Delivered - Late,On Time,0,On Time,2026-05
+DEL-0128,ORD-0128,CUST-0073,Mount Isa QLD,remote,2026-05-04,2026-05-13,2026-05-10,Delivered,On Time,0,On Time,2026-05
+DEL-0128,ORD-0128,CUST-0073,Mount Isa QLD,remote,2026-05-04,2026-05-13,2026-05-10,Delivered,On Time,0,On Time,2026-05
+DEL-0103,ORD-0103,CUST-0099,Broome North West,remote,2026-05-07,2026-05-10,2026-05-10,Delivered - Late,On Time,0,On Time,2026-05
+DEL-0172,ORD-0172,CUST-0038,Kalgoorlie West,remote,2026-05-08,2026-05-15,2026-05-10,Delivered,On Time,0,On Time,2026-05
+DEL-0128,ORD-0128,CUST-0073,Mount Isa QLD,remote,2026-05-04,2026-05-13,2026-05-10,Delivered,On Time,0,On Time,2026-05
+DEL-0172,ORD-0172,CUST-0038,Kalgoorlie West,remote,2026-05-08,2026-05-15,2026-05-10,Delivered,On Time,0,On Time,2026-05
+DEL-0184,ORD-0184,CUST-0089,Wollongong East,regional,2026-05-03,2026-05-07,2026-05-10,Delivered - Late,Late,3,1-3 Days Late,2026-05
+DEL-0180,ORD-0180,CUST-0049,Wollongong East,regional,2026-05-04,2026-05-09,2026-05-10,In Transit,Late,1,1-3 Days Late,2026-05
+DEL-0184,ORD-0184,CUST-0089,Wollongong East,regional,2026-05-03,2026-05-07,2026-05-10,Delivered - Late,Late,3,1-3 Days Late,2026-05
+DEL-0180,ORD-0180,CUST-0049,Wollongong East,regional,2026-05-04,2026-05-09,2026-05-10,In Transit,Late,1,1-3 Days Late,2026-05
+DEL-0172,ORD-0172,CUST-0038,Kalgoorlie West,remote,2026-05-08,2026-05-15,2026-05-10,Delivered,On Time,0,On Time,2026-05
+DEL-0184,ORD-0184,CUST-0089,Wollongong East,regional,2026-05-03,2026-05-07,2026-05-10,Delivered - Late,Late,3,1-3 Days Late,2026-05
+DEL-0172,ORD-0172,CUST-0038,Kalgoorlie West,remote,2026-05-08,2026-05-15,2026-05-10,Delivered,On Time,0,On Time,2026-05
+DEL-0128,ORD-0128,CUST-0073,Mount Isa QLD,remote,2026-05-04,2026-05-13,2026-05-10,Delivered,On Time,0,On Time,2026-05
+DEL-0180,ORD-0180,CUST-0049,Wollongong East,regional,2026-05-04,2026-05-09,2026-05-10,In Transit,Late,1,1-3 Days Late,2026-05
+DEL-0103,ORD-0103,CUST-0099,Broome North West,remote,2026-05-07,2026-05-10,2026-05-10,Delivered - Late,On Time,0,On Time,2026-05
+DEL-0180,ORD-0180,CUST-0049,Wollongong East,regional,2026-05-04,2026-05-09,2026-05-10,In Transit,Late,1,1-3 Days Late,2026-05
+DEL-0184,ORD-0184,CUST-0089,Wollongong East,regional,2026-05-03,2026-05-07,2026-05-10,Delivered - Late,Late,3,1-3 Days Late,2026-05
+DEL-0103,ORD-0103,CUST-0099,Broome North West,remote,2026-05-07,2026-05-10,2026-05-10,Delivered - Late,On Time,0,On Time,2026-05
+DEL-0128,ORD-0128,CUST-0073,Mount Isa QLD,remote,2026-05-04,2026-05-13,2026-05-10,Delivered,On Time,0,On Time,2026-05
+DEL-0103,ORD-0103,CUST-0099,Broome North West,remote,2026-05-07,2026-05-10,2026-05-10,Delivered - Late,On Time,0,On Time,2026-05
+DEL-0172,ORD-0172,CUST-0038,Kalgoorlie West,remote,2026-05-08,2026-05-15,2026-05-10,Delivered,On Time,0,On Time,2026-05
+DEL-0184,ORD-0184,CUST-0089,Wollongong East,regional,2026-05-03,2026-05-07,2026-05-10,Delivered - Late,Late,3,1-3 Days Late,2026-05
+DEL-0200,ORD-0200,CUST-0080,Newcastle Regional,regional,2026-05-05,2026-05-10,2026-05-11,In Transit,Late,1,1-3 Days Late,2026-05
+DEL-0200,ORD-0200,CUST-0080,Newcastle Regional,regional,2026-05-05,2026-05-10,2026-05-11,In Transit,Late,1,1-3 Days Late,2026-05
+DEL-0200,ORD-0200,CUST-0080,Newcastle Regional,regional,2026-05-05,2026-05-10,2026-05-11,In Transit,Late,1,1-3 Days Late,2026-05
+DEL-0200,ORD-0200,CUST-0080,Newcastle Regional,regional,2026-05-05,2026-05-10,2026-05-11,In Transit,Late,1,1-3 Days Late,2026-05
+DEL-0200,ORD-0200,CUST-0080,Newcastle Regional,regional,2026-05-05,2026-05-10,2026-05-11,In Transit,Late,1,1-3 Days Late,2026-05
+DEL-0002,ORD-0002,CUST-0095,Adelaide Central,metro,2026-05-05,2026-05-09,2026-05-12,Delivered,Late,3,1-3 Days Late,2026-05
+DEL-0002,ORD-0002,CUST-0095,Adelaide Central,metro,2026-05-05,2026-05-09,2026-05-12,Delivered,Late,3,1-3 Days Late,2026-05
+DEL-0156,ORD-0156,CUST-0089,Townsville North,regional,2026-05-07,2026-05-16,2026-05-12,Delivered,On Time,0,On Time,2026-05
+DEL-0156,ORD-0156,CUST-0089,Townsville North,regional,2026-05-07,2026-05-16,2026-05-12,Delivered,On Time,0,On Time,2026-05
+DEL-0156,ORD-0156,CUST-0089,Townsville North,regional,2026-05-07,2026-05-16,2026-05-12,Delivered,On Time,0,On Time,2026-05
+DEL-0156,ORD-0156,CUST-0089,Townsville North,regional,2026-05-07,2026-05-16,2026-05-12,Delivered,On Time,0,On Time,2026-05
+DEL-0002,ORD-0002,CUST-0095,Adelaide Central,metro,2026-05-05,2026-05-09,2026-05-12,Delivered,Late,3,1-3 Days Late,2026-05
+DEL-0002,ORD-0002,CUST-0095,Adelaide Central,metro,2026-05-05,2026-05-09,2026-05-12,Delivered,Late,3,1-3 Days Late,2026-05
+DEL-0156,ORD-0156,CUST-0089,Townsville North,regional,2026-05-07,2026-05-16,2026-05-12,Delivered,On Time,0,On Time,2026-05
+DEL-0002,ORD-0002,CUST-0095,Adelaide Central,metro,2026-05-05,2026-05-09,2026-05-12,Delivered,Late,3,1-3 Days Late,2026-05
+DEL-0021,ORD-0021,CUST-0015,Perth Freight,metro,2026-04-30,2026-05-05,2026-05-13,Delivered - Late,Late,8,Over 7 Days Late,2026-05
+DEL-0021,ORD-0021,CUST-0015,Perth Freight,metro,2026-04-30,2026-05-05,2026-05-13,Delivered - Late,Late,8,Over 7 Days Late,2026-05
+DEL-0021,ORD-0021,CUST-0015,Perth Freight,metro,2026-04-30,2026-05-05,2026-05-13,Delivered - Late,Late,8,Over 7 Days Late,2026-05
+DEL-0119,ORD-0119,CUST-0049,Wollongong East,regional,2026-05-09,2026-05-15,2026-05-13,Delivered,On Time,0,On Time,2026-05
+DEL-0119,ORD-0119,CUST-0049,Wollongong East,regional,2026-05-09,2026-05-15,2026-05-13,Delivered,On Time,0,On Time,2026-05
+DEL-0021,ORD-0021,CUST-0015,Perth Freight,metro,2026-04-30,2026-05-05,2026-05-13,Delivered - Late,Late,8,Over 7 Days Late,2026-05
+DEL-0021,ORD-0021,CUST-0015,Perth Freight,metro,2026-04-30,2026-05-05,2026-05-13,Delivered - Late,Late,8,Over 7 Days Late,2026-05
+DEL-0119,ORD-0119,CUST-0049,Wollongong East,regional,2026-05-09,2026-05-15,2026-05-13,Delivered,On Time,0,On Time,2026-05
+DEL-0119,ORD-0119,CUST-0049,Wollongong East,regional,2026-05-09,2026-05-15,2026-05-13,Delivered,On Time,0,On Time,2026-05
+DEL-0119,ORD-0119,CUST-0049,Wollongong East,regional,2026-05-09,2026-05-15,2026-05-13,Delivered,On Time,0,On Time,2026-05
+DEL-0023,ORD-0023,CUST-0071,Sydney Metro,metro,2026-05-06,2026-05-10,2026-05-14,Delivered,Late,4,4-7 Days Late,2026-05
+DEL-0023,ORD-0023,CUST-0071,Sydney Metro,metro,2026-05-06,2026-05-10,2026-05-14,Delivered,Late,4,4-7 Days Late,2026-05
+DEL-0023,ORD-0023,CUST-0071,Sydney Metro,metro,2026-05-06,2026-05-10,2026-05-14,Delivered,Late,4,4-7 Days Late,2026-05
+DEL-0148,ORD-0148,CUST-0008,Mount Isa QLD,remote,2026-05-11,2026-05-15,2026-05-14,Delivered,On Time,0,On Time,2026-05
+DEL-0023,ORD-0023,CUST-0071,Sydney Metro,metro,2026-05-06,2026-05-10,2026-05-14,Delivered,Late,4,4-7 Days Late,2026-05
+DEL-0148,ORD-0148,CUST-0008,Mount Isa QLD,remote,2026-05-11,2026-05-15,2026-05-14,Delivered,On Time,0,On Time,2026-05
+DEL-0148,ORD-0148,CUST-0008,Mount Isa QLD,remote,2026-05-11,2026-05-15,2026-05-14,Delivered,On Time,0,On Time,2026-05
+DEL-0023,ORD-0023,CUST-0071,Sydney Metro,metro,2026-05-06,2026-05-10,2026-05-14,Delivered,Late,4,4-7 Days Late,2026-05
+DEL-0148,ORD-0148,CUST-0008,Mount Isa QLD,remote,2026-05-11,2026-05-15,2026-05-14,Delivered,On Time,0,On Time,2026-05
+DEL-0148,ORD-0148,CUST-0008,Mount Isa QLD,remote,2026-05-11,2026-05-15,2026-05-14,Delivered,On Time,0,On Time,2026-05
+DEL-0111,ORD-0111,CUST-0042,Cairns Far North,regional,2026-05-13,2026-05-22,2026-05-15,Delivered - Late,On Time,0,On Time,2026-05
+DEL-0048,ORD-0048,CUST-0094,Alice Springs,remote,2026-05-04,2026-05-14,2026-05-15,Delivered,Late,1,1-3 Days Late,2026-05
+DEL-0186,ORD-0186,CUST-0009,Darwin Depot,regional,2026-05-01,2026-05-08,2026-05-15,Delivered - Late,Late,7,4-7 Days Late,2026-05
+DEL-0186,ORD-0186,CUST-0009,Darwin Depot,regional,2026-05-01,2026-05-08,2026-05-15,Delivered - Late,Late,7,4-7 Days Late,2026-05
+DEL-0191,ORD-0191,CUST-0049,Mount Isa QLD,remote,2026-05-06,2026-05-12,2026-05-15,Delivered,Late,3,1-3 Days Late,2026-05
+DEL-0191,ORD-0191,CUST-0049,Mount Isa QLD,remote,2026-05-06,2026-05-12,2026-05-15,Delivered,Late,3,1-3 Days Late,2026-05
+DEL-0048,ORD-0048,CUST-0094,Alice Springs,remote,2026-05-04,2026-05-14,2026-05-15,Delivered,Late,1,1-3 Days Late,2026-05
+DEL-0111,ORD-0111,CUST-0042,Cairns Far North,regional,2026-05-13,2026-05-22,2026-05-15,Delivered - Late,On Time,0,On Time,2026-05
+DEL-0191,ORD-0191,CUST-0049,Mount Isa QLD,remote,2026-05-06,2026-05-12,2026-05-15,Delivered,Late,3,1-3 Days Late,2026-05
+DEL-0186,ORD-0186,CUST-0009,Darwin Depot,regional,2026-05-01,2026-05-08,2026-05-15,Delivered - Late,Late,7,4-7 Days Late,2026-05
+DEL-0111,ORD-0111,CUST-0042,Cairns Far North,regional,2026-05-13,2026-05-22,2026-05-15,Delivered - Late,On Time,0,On Time,2026-05
+DEL-0191,ORD-0191,CUST-0049,Mount Isa QLD,remote,2026-05-06,2026-05-12,2026-05-15,Delivered,Late,3,1-3 Days Late,2026-05
+DEL-0111,ORD-0111,CUST-0042,Cairns Far North,regional,2026-05-13,2026-05-22,2026-05-15,Delivered - Late,On Time,0,On Time,2026-05
+DEL-0186,ORD-0186,CUST-0009,Darwin Depot,regional,2026-05-01,2026-05-08,2026-05-15,Delivered - Late,Late,7,4-7 Days Late,2026-05
+DEL-0048,ORD-0048,CUST-0094,Alice Springs,remote,2026-05-04,2026-05-14,2026-05-15,Delivered,Late,1,1-3 Days Late,2026-05
+DEL-0048,ORD-0048,CUST-0094,Alice Springs,remote,2026-05-04,2026-05-14,2026-05-15,Delivered,Late,1,1-3 Days Late,2026-05
+DEL-0191,ORD-0191,CUST-0049,Mount Isa QLD,remote,2026-05-06,2026-05-12,2026-05-15,Delivered,Late,3,1-3 Days Late,2026-05
+DEL-0111,ORD-0111,CUST-0042,Cairns Far North,regional,2026-05-13,2026-05-22,2026-05-15,Delivered - Late,On Time,0,On Time,2026-05
+DEL-0186,ORD-0186,CUST-0009,Darwin Depot,regional,2026-05-01,2026-05-08,2026-05-15,Delivered - Late,Late,7,4-7 Days Late,2026-05
+DEL-0048,ORD-0048,CUST-0094,Alice Springs,remote,2026-05-04,2026-05-14,2026-05-15,Delivered,Late,1,1-3 Days Late,2026-05
+DEL-0005,ORD-0005,CUST-0036,Sydney Metro,metro,2026-05-13,2026-05-18,2026-05-16,Delivered,On Time,0,On Time,2026-05
+DEL-0005,ORD-0005,CUST-0036,Sydney Metro,metro,2026-05-13,2026-05-18,2026-05-16,Delivered,On Time,0,On Time,2026-05
+DEL-0005,ORD-0005,CUST-0036,Sydney Metro,metro,2026-05-13,2026-05-18,2026-05-16,Delivered,On Time,0,On Time,2026-05
+DEL-0005,ORD-0005,CUST-0036,Sydney Metro,metro,2026-05-13,2026-05-18,2026-05-16,Delivered,On Time,0,On Time,2026-05
+DEL-0005,ORD-0005,CUST-0036,Sydney Metro,metro,2026-05-13,2026-05-18,2026-05-16,Delivered,On Time,0,On Time,2026-05
+DEL-0174,ORD-0174,CUST-0077,Kalgoorlie West,remote,2026-05-12,2026-05-17,2026-05-17,Delivered - Late,On Time,0,On Time,2026-05
+DEL-0174,ORD-0174,CUST-0077,Kalgoorlie West,remote,2026-05-12,2026-05-17,2026-05-17,Delivered - Late,On Time,0,On Time,2026-05
+DEL-0174,ORD-0174,CUST-0077,Kalgoorlie West,remote,2026-05-12,2026-05-17,2026-05-17,Delivered - Late,On Time,0,On Time,2026-05
+DEL-0174,ORD-0174,CUST-0077,Kalgoorlie West,remote,2026-05-12,2026-05-17,2026-05-17,Delivered - Late,On Time,0,On Time,2026-05
+DEL-0174,ORD-0174,CUST-0077,Kalgoorlie West,remote,2026-05-12,2026-05-17,2026-05-17,Delivered - Late,On Time,0,On Time,2026-05
+DEL-0138,ORD-0138,CUST-0062,Newcastle Regional,regional,2026-05-10,2026-05-17,2026-05-18,Delivered - Late,Late,1,1-3 Days Late,2026-05
+DEL-0138,ORD-0138,CUST-0062,Newcastle Regional,regional,2026-05-10,2026-05-17,2026-05-18,Delivered - Late,Late,1,1-3 Days Late,2026-05
+DEL-0138,ORD-0138,CUST-0062,Newcastle Regional,regional,2026-05-10,2026-05-17,2026-05-18,Delivered - Late,Late,1,1-3 Days Late,2026-05
+DEL-0138,ORD-0138,CUST-0062,Newcastle Regional,regional,2026-05-10,2026-05-17,2026-05-18,Delivered - Late,Late,1,1-3 Days Late,2026-05
+DEL-0138,ORD-0138,CUST-0062,Newcastle Regional,regional,2026-05-10,2026-05-17,2026-05-18,Delivered - Late,Late,1,1-3 Days Late,2026-05
+DEL-0004,ORD-0004,CUST-0072,Canberra Logistics,metro,2026-05-09,2026-05-18,2026-05-19,Delivered - Late,Late,1,1-3 Days Late,2026-05
+DEL-0187,ORD-0187,CUST-0056,Adelaide Central,metro,2026-05-13,2026-05-17,2026-05-19,Delivered,Late,2,1-3 Days Late,2026-05
+DEL-0004,ORD-0004,CUST-0072,Canberra Logistics,metro,2026-05-09,2026-05-18,2026-05-19,Delivered - Late,Late,1,1-3 Days Late,2026-05
+DEL-0033,ORD-0033,CUST-0089,Canberra Logistics,metro,2026-05-09,2026-05-16,2026-05-19,Delivered,Late,3,1-3 Days Late,2026-05
+DEL-0033,ORD-0033,CUST-0089,Canberra Logistics,metro,2026-05-09,2026-05-16,2026-05-19,Delivered,Late,3,1-3 Days Late,2026-05
+DEL-0114,ORD-0114,CUST-0084,Melbourne Central,metro,2026-05-13,2026-05-16,2026-05-19,Delivered,Late,3,1-3 Days Late,2026-05
+DEL-0030,ORD-0030,CUST-0011,Brisbane Hub,metro,2026-05-11,2026-05-21,2026-05-19,Delivered - Late,On Time,0,On Time,2026-05
+DEL-0033,ORD-0033,CUST-0089,Canberra Logistics,metro,2026-05-09,2026-05-16,2026-05-19,Delivered,Late,3,1-3 Days Late,2026-05
+DEL-0030,ORD-0030,CUST-0011,Brisbane Hub,metro,2026-05-11,2026-05-21,2026-05-19,Delivered - Late,On Time,0,On Time,2026-05
+DEL-0187,ORD-0187,CUST-0056,Adelaide Central,metro,2026-05-13,2026-05-17,2026-05-19,Delivered,Late,2,1-3 Days Late,2026-05
+DEL-0114,ORD-0114,CUST-0084,Melbourne Central,metro,2026-05-13,2026-05-16,2026-05-19,Delivered,Late,3,1-3 Days Late,2026-05
+DEL-0004,ORD-0004,CUST-0072,Canberra Logistics,metro,2026-05-09,2026-05-18,2026-05-19,Delivered - Late,Late,1,1-3 Days Late,2026-05
+DEL-0114,ORD-0114,CUST-0084,Melbourne Central,metro,2026-05-13,2026-05-16,2026-05-19,Delivered,Late,3,1-3 Days Late,2026-05
+DEL-0033,ORD-0033,CUST-0089,Canberra Logistics,metro,2026-05-09,2026-05-16,2026-05-19,Delivered,Late,3,1-3 Days Late,2026-05
+DEL-0004,ORD-0004,CUST-0072,Canberra Logistics,metro,2026-05-09,2026-05-18,2026-05-19,Delivered - Late,Late,1,1-3 Days Late,2026-05
+DEL-0187,ORD-0187,CUST-0056,Adelaide Central,metro,2026-05-13,2026-05-17,2026-05-19,Delivered,Late,2,1-3 Days Late,2026-05
+DEL-0114,ORD-0114,CUST-0084,Melbourne Central,metro,2026-05-13,2026-05-16,2026-05-19,Delivered,Late,3,1-3 Days Late,2026-05
+DEL-0030,ORD-0030,CUST-0011,Brisbane Hub,metro,2026-05-11,2026-05-21,2026-05-19,Delivered - Late,On Time,0,On Time,2026-05
+DEL-0114,ORD-0114,CUST-0084,Melbourne Central,metro,2026-05-13,2026-05-16,2026-05-19,Delivered,Late,3,1-3 Days Late,2026-05
+DEL-0030,ORD-0030,CUST-0011,Brisbane Hub,metro,2026-05-11,2026-05-21,2026-05-19,Delivered - Late,On Time,0,On Time,2026-05
+DEL-0030,ORD-0030,CUST-0011,Brisbane Hub,metro,2026-05-11,2026-05-21,2026-05-19,Delivered - Late,On Time,0,On Time,2026-05
+DEL-0033,ORD-0033,CUST-0089,Canberra Logistics,metro,2026-05-09,2026-05-16,2026-05-19,Delivered,Late,3,1-3 Days Late,2026-05
+DEL-0187,ORD-0187,CUST-0056,Adelaide Central,metro,2026-05-13,2026-05-17,2026-05-19,Delivered,Late,2,1-3 Days Late,2026-05
+DEL-0004,ORD-0004,CUST-0072,Canberra Logistics,metro,2026-05-09,2026-05-18,2026-05-19,Delivered - Late,Late,1,1-3 Days Late,2026-05
+DEL-0187,ORD-0187,CUST-0056,Adelaide Central,metro,2026-05-13,2026-05-17,2026-05-19,Delivered,Late,2,1-3 Days Late,2026-05
+DEL-0087,ORD-0087,CUST-0066,Mackay North,regional,2026-05-17,2026-05-22,2026-05-20,In Transit,On Time,0,On Time,2026-05
+DEL-0087,ORD-0087,CUST-0066,Mackay North,regional,2026-05-17,2026-05-22,2026-05-20,In Transit,On Time,0,On Time,2026-05
+DEL-0105,ORD-0105,CUST-0054,Alice Springs,remote,2026-05-12,2026-05-18,2026-05-20,Delivered - Late,Late,2,1-3 Days Late,2026-05
+DEL-0105,ORD-0105,CUST-0054,Alice Springs,remote,2026-05-12,2026-05-18,2026-05-20,Delivered - Late,Late,2,1-3 Days Late,2026-05
+DEL-0087,ORD-0087,CUST-0066,Mackay North,regional,2026-05-17,2026-05-22,2026-05-20,In Transit,On Time,0,On Time,2026-05
+DEL-0105,ORD-0105,CUST-0054,Alice Springs,remote,2026-05-12,2026-05-18,2026-05-20,Delivered - Late,Late,2,1-3 Days Late,2026-05
+DEL-0087,ORD-0087,CUST-0066,Mackay North,regional,2026-05-17,2026-05-22,2026-05-20,In Transit,On Time,0,On Time,2026-05
+DEL-0087,ORD-0087,CUST-0066,Mackay North,regional,2026-05-17,2026-05-22,2026-05-20,In Transit,On Time,0,On Time,2026-05
+DEL-0105,ORD-0105,CUST-0054,Alice Springs,remote,2026-05-12,2026-05-18,2026-05-20,Delivered - Late,Late,2,1-3 Days Late,2026-05
+DEL-0105,ORD-0105,CUST-0054,Alice Springs,remote,2026-05-12,2026-05-18,2026-05-20,Delivered - Late,Late,2,1-3 Days Late,2026-05
+DEL-0089,ORD-0089,CUST-0040,Darwin Depot,regional,2026-05-18,2026-05-24,2026-05-21,In Transit,On Time,0,On Time,2026-05
+DEL-0199,ORD-0199,CUST-0030,Mount Isa QLD,remote,2026-05-17,2026-05-25,2026-05-21,In Transit,On Time,0,On Time,2026-05
+DEL-0199,ORD-0199,CUST-0030,Mount Isa QLD,remote,2026-05-17,2026-05-25,2026-05-21,In Transit,On Time,0,On Time,2026-05
+DEL-0089,ORD-0089,CUST-0040,Darwin Depot,regional,2026-05-18,2026-05-24,2026-05-21,In Transit,On Time,0,On Time,2026-05
+DEL-0071,ORD-0071,CUST-0095,Cairns Far North,regional,2026-05-15,2026-05-24,2026-05-21,In Transit,On Time,0,On Time,2026-05
+DEL-0199,ORD-0199,CUST-0030,Mount Isa QLD,remote,2026-05-17,2026-05-25,2026-05-21,In Transit,On Time,0,On Time,2026-05
+DEL-0199,ORD-0199,CUST-0030,Mount Isa QLD,remote,2026-05-17,2026-05-25,2026-05-21,In Transit,On Time,0,On Time,2026-05
+DEL-0071,ORD-0071,CUST-0095,Cairns Far North,regional,2026-05-15,2026-05-24,2026-05-21,In Transit,On Time,0,On Time,2026-05
+DEL-0089,ORD-0089,CUST-0040,Darwin Depot,regional,2026-05-18,2026-05-24,2026-05-21,In Transit,On Time,0,On Time,2026-05
+DEL-0199,ORD-0199,CUST-0030,Mount Isa QLD,remote,2026-05-17,2026-05-25,2026-05-21,In Transit,On Time,0,On Time,2026-05
+DEL-0071,ORD-0071,CUST-0095,Cairns Far North,regional,2026-05-15,2026-05-24,2026-05-21,In Transit,On Time,0,On Time,2026-05
+DEL-0071,ORD-0071,CUST-0095,Cairns Far North,regional,2026-05-15,2026-05-24,2026-05-21,In Transit,On Time,0,On Time,2026-05
+DEL-0089,ORD-0089,CUST-0040,Darwin Depot,regional,2026-05-18,2026-05-24,2026-05-21,In Transit,On Time,0,On Time,2026-05
+DEL-0089,ORD-0089,CUST-0040,Darwin Depot,regional,2026-05-18,2026-05-24,2026-05-21,In Transit,On Time,0,On Time,2026-05
+DEL-0071,ORD-0071,CUST-0095,Cairns Far North,regional,2026-05-15,2026-05-24,2026-05-21,In Transit,On Time,0,On Time,2026-05
+DEL-0137,ORD-0137,CUST-0016,Alice Springs,remote,2026-05-14,2026-05-19,2026-05-22,Delivered - Late,Late,3,1-3 Days Late,2026-05
+DEL-0137,ORD-0137,CUST-0016,Alice Springs,remote,2026-05-14,2026-05-19,2026-05-22,Delivered - Late,Late,3,1-3 Days Late,2026-05
+DEL-0137,ORD-0137,CUST-0016,Alice Springs,remote,2026-05-14,2026-05-19,2026-05-22,Delivered - Late,Late,3,1-3 Days Late,2026-05
+DEL-0137,ORD-0137,CUST-0016,Alice Springs,remote,2026-05-14,2026-05-19,2026-05-22,Delivered - Late,Late,3,1-3 Days Late,2026-05
+DEL-0137,ORD-0137,CUST-0016,Alice Springs,remote,2026-05-14,2026-05-19,2026-05-22,Delivered - Late,Late,3,1-3 Days Late,2026-05
+DEL-0024,ORD-0024,CUST-0097,Newcastle Regional,regional,2026-05-14,2026-05-22,2026-05-23,In Transit,Late,1,1-3 Days Late,2026-05
+DEL-0121,ORD-0121,CUST-0016,Broome North West,remote,2026-05-15,2026-05-18,2026-05-23,Delivered,Late,5,4-7 Days Late,2026-05
+DEL-0121,ORD-0121,CUST-0016,Broome North West,remote,2026-05-15,2026-05-18,2026-05-23,Delivered,Late,5,4-7 Days Late,2026-05
+DEL-0024,ORD-0024,CUST-0097,Newcastle Regional,regional,2026-05-14,2026-05-22,2026-05-23,In Transit,Late,1,1-3 Days Late,2026-05
+DEL-0024,ORD-0024,CUST-0097,Newcastle Regional,regional,2026-05-14,2026-05-22,2026-05-23,In Transit,Late,1,1-3 Days Late,2026-05
+DEL-0121,ORD-0121,CUST-0016,Broome North West,remote,2026-05-15,2026-05-18,2026-05-23,Delivered,Late,5,4-7 Days Late,2026-05
+DEL-0121,ORD-0121,CUST-0016,Broome North West,remote,2026-05-15,2026-05-18,2026-05-23,Delivered,Late,5,4-7 Days Late,2026-05
+DEL-0121,ORD-0121,CUST-0016,Broome North West,remote,2026-05-15,2026-05-18,2026-05-23,Delivered,Late,5,4-7 Days Late,2026-05
+DEL-0024,ORD-0024,CUST-0097,Newcastle Regional,regional,2026-05-14,2026-05-22,2026-05-23,In Transit,Late,1,1-3 Days Late,2026-05
+DEL-0024,ORD-0024,CUST-0097,Newcastle Regional,regional,2026-05-14,2026-05-22,2026-05-23,In Transit,Late,1,1-3 Days Late,2026-05
+DEL-0070,ORD-0070,CUST-0031,Hobart Terminal,metro,2026-05-17,2026-05-22,2026-05-24,Delivered - Late,Late,2,1-3 Days Late,2026-05
+DEL-0070,ORD-0070,CUST-0031,Hobart Terminal,metro,2026-05-17,2026-05-22,2026-05-24,Delivered - Late,Late,2,1-3 Days Late,2026-05
+DEL-0070,ORD-0070,CUST-0031,Hobart Terminal,metro,2026-05-17,2026-05-22,2026-05-24,Delivered - Late,Late,2,1-3 Days Late,2026-05
+DEL-0038,ORD-0038,CUST-0070,Perth Freight,metro,2026-05-10,2026-05-20,2026-05-24,Delivered,Late,4,4-7 Days Late,2026-05
+DEL-0038,ORD-0038,CUST-0070,Perth Freight,metro,2026-05-10,2026-05-20,2026-05-24,Delivered,Late,4,4-7 Days Late,2026-05
+DEL-0038,ORD-0038,CUST-0070,Perth Freight,metro,2026-05-10,2026-05-20,2026-05-24,Delivered,Late,4,4-7 Days Late,2026-05
+DEL-0038,ORD-0038,CUST-0070,Perth Freight,metro,2026-05-10,2026-05-20,2026-05-24,Delivered,Late,4,4-7 Days Late,2026-05
+DEL-0070,ORD-0070,CUST-0031,Hobart Terminal,metro,2026-05-17,2026-05-22,2026-05-24,Delivered - Late,Late,2,1-3 Days Late,2026-05
+DEL-0038,ORD-0038,CUST-0070,Perth Freight,metro,2026-05-10,2026-05-20,2026-05-24,Delivered,Late,4,4-7 Days Late,2026-05
+DEL-0070,ORD-0070,CUST-0031,Hobart Terminal,metro,2026-05-17,2026-05-22,2026-05-24,Delivered - Late,Late,2,1-3 Days Late,2026-05
+DEL-0096,ORD-0096,CUST-0065,Albury Wodonga,regional,2026-05-20,2026-05-30,2026-05-25,Delivered,On Time,0,On Time,2026-05
+DEL-0107,ORD-0107,CUST-0052,Hobart Terminal,metro,2026-05-21,2026-05-31,2026-05-25,In Transit,On Time,0,On Time,2026-05
+DEL-0107,ORD-0107,CUST-0052,Hobart Terminal,metro,2026-05-21,2026-05-31,2026-05-25,In Transit,On Time,0,On Time,2026-05
+DEL-0096,ORD-0096,CUST-0065,Albury Wodonga,regional,2026-05-20,2026-05-30,2026-05-25,Delivered,On Time,0,On Time,2026-05
+DEL-0107,ORD-0107,CUST-0052,Hobart Terminal,metro,2026-05-21,2026-05-31,2026-05-25,In Transit,On Time,0,On Time,2026-05
+DEL-0096,ORD-0096,CUST-0065,Albury Wodonga,regional,2026-05-20,2026-05-30,2026-05-25,Delivered,On Time,0,On Time,2026-05
+DEL-0107,ORD-0107,CUST-0052,Hobart Terminal,metro,2026-05-21,2026-05-31,2026-05-25,In Transit,On Time,0,On Time,2026-05
+DEL-0107,ORD-0107,CUST-0052,Hobart Terminal,metro,2026-05-21,2026-05-31,2026-05-25,In Transit,On Time,0,On Time,2026-05
+DEL-0096,ORD-0096,CUST-0065,Albury Wodonga,regional,2026-05-20,2026-05-30,2026-05-25,Delivered,On Time,0,On Time,2026-05
+DEL-0096,ORD-0096,CUST-0065,Albury Wodonga,regional,2026-05-20,2026-05-30,2026-05-25,Delivered,On Time,0,On Time,2026-05
+DEL-0044,ORD-0044,CUST-0010,Bendigo Central,regional,2026-05-18,2026-05-22,2026-05-26,Delivered - Late,Late,4,4-7 Days Late,2026-05
+DEL-0044,ORD-0044,CUST-0010,Bendigo Central,regional,2026-05-18,2026-05-22,2026-05-26,Delivered - Late,Late,4,4-7 Days Late,2026-05
+DEL-0044,ORD-0044,CUST-0010,Bendigo Central,regional,2026-05-18,2026-05-22,2026-05-26,Delivered - Late,Late,4,4-7 Days Late,2026-05
+DEL-0044,ORD-0044,CUST-0010,Bendigo Central,regional,2026-05-18,2026-05-22,2026-05-26,Delivered - Late,Late,4,4-7 Days Late,2026-05
+DEL-0044,ORD-0044,CUST-0010,Bendigo Central,regional,2026-05-18,2026-05-22,2026-05-26,Delivered - Late,Late,4,4-7 Days Late,2026-05
+DEL-0069,ORD-0069,CUST-0100,Alice Springs,remote,2026-05-25,2026-06-03,2026-05-28,Delivered,On Time,0,On Time,2026-05
+DEL-0007,ORD-0007,CUST-0013,Geelong South West,regional,2026-05-22,2026-05-30,2026-05-28,Delivered - Late,On Time,0,On Time,2026-05
+DEL-0127,ORD-0127,CUST-0012,Newcastle Regional,regional,2026-05-25,2026-06-04,2026-05-28,Delivered - Late,On Time,0,On Time,2026-05
+DEL-0015,ORD-0015,CUST-0029,Cairns Far North,regional,2026-05-21,2026-05-24,2026-05-28,Delivered - Late,Late,4,4-7 Days Late,2026-05
+DEL-0007,ORD-0007,CUST-0013,Geelong South West,regional,2026-05-22,2026-05-30,2026-05-28,Delivered - Late,On Time,0,On Time,2026-05
+DEL-0007,ORD-0007,CUST-0013,Geelong South West,regional,2026-05-22,2026-05-30,2026-05-28,Delivered - Late,On Time,0,On Time,2026-05
+DEL-0026,ORD-0026,CUST-0065,Adelaide Central,metro,2026-05-24,2026-05-31,2026-05-28,Delivered,On Time,0,On Time,2026-05
+DEL-0127,ORD-0127,CUST-0012,Newcastle Regional,regional,2026-05-25,2026-06-04,2026-05-28,Delivered - Late,On Time,0,On Time,2026-05
+DEL-0007,ORD-0007,CUST-0013,Geelong South West,regional,2026-05-22,2026-05-30,2026-05-28,Delivered - Late,On Time,0,On Time,2026-05
+DEL-0069,ORD-0069,CUST-0100,Alice Springs,remote,2026-05-25,2026-06-03,2026-05-28,Delivered,On Time,0,On Time,2026-05
+DEL-0127,ORD-0127,CUST-0012,Newcastle Regional,regional,2026-05-25,2026-06-04,2026-05-28,Delivered - Late,On Time,0,On Time,2026-05
+DEL-0069,ORD-0069,CUST-0100,Alice Springs,remote,2026-05-25,2026-06-03,2026-05-28,Delivered,On Time,0,On Time,2026-05
+DEL-0007,ORD-0007,CUST-0013,Geelong South West,regional,2026-05-22,2026-05-30,2026-05-28,Delivered - Late,On Time,0,On Time,2026-05
+DEL-0026,ORD-0026,CUST-0065,Adelaide Central,metro,2026-05-24,2026-05-31,2026-05-28,Delivered,On Time,0,On Time,2026-05
+DEL-0069,ORD-0069,CUST-0100,Alice Springs,remote,2026-05-25,2026-06-03,2026-05-28,Delivered,On Time,0,On Time,2026-05
+DEL-0015,ORD-0015,CUST-0029,Cairns Far North,regional,2026-05-21,2026-05-24,2026-05-28,Delivered - Late,Late,4,4-7 Days Late,2026-05
+DEL-0015,ORD-0015,CUST-0029,Cairns Far North,regional,2026-05-21,2026-05-24,2026-05-28,Delivered - Late,Late,4,4-7 Days Late,2026-05
+DEL-0127,ORD-0127,CUST-0012,Newcastle Regional,regional,2026-05-25,2026-06-04,2026-05-28,Delivered - Late,On Time,0,On Time,2026-05
+DEL-0026,ORD-0026,CUST-0065,Adelaide Central,metro,2026-05-24,2026-05-31,2026-05-28,Delivered,On Time,0,On Time,2026-05
+DEL-0026,ORD-0026,CUST-0065,Adelaide Central,metro,2026-05-24,2026-05-31,2026-05-28,Delivered,On Time,0,On Time,2026-05
+DEL-0026,ORD-0026,CUST-0065,Adelaide Central,metro,2026-05-24,2026-05-31,2026-05-28,Delivered,On Time,0,On Time,2026-05
+DEL-0069,ORD-0069,CUST-0100,Alice Springs,remote,2026-05-25,2026-06-03,2026-05-28,Delivered,On Time,0,On Time,2026-05
+DEL-0015,ORD-0015,CUST-0029,Cairns Far North,regional,2026-05-21,2026-05-24,2026-05-28,Delivered - Late,Late,4,4-7 Days Late,2026-05
+DEL-0127,ORD-0127,CUST-0012,Newcastle Regional,regional,2026-05-25,2026-06-04,2026-05-28,Delivered - Late,On Time,0,On Time,2026-05
+DEL-0015,ORD-0015,CUST-0029,Cairns Far North,regional,2026-05-21,2026-05-24,2026-05-28,Delivered - Late,Late,4,4-7 Days Late,2026-05
+DEL-0165,ORD-0165,CUST-0099,Wollongong East,regional,2026-05-23,2026-05-26,2026-05-29,Delivered,Late,3,1-3 Days Late,2026-05
+DEL-0165,ORD-0165,CUST-0099,Wollongong East,regional,2026-05-23,2026-05-26,2026-05-29,Delivered,Late,3,1-3 Days Late,2026-05
+DEL-0112,ORD-0112,CUST-0054,Newcastle Regional,regional,2026-05-21,2026-05-25,2026-05-29,Delivered,Late,4,4-7 Days Late,2026-05
+DEL-0165,ORD-0165,CUST-0099,Wollongong East,regional,2026-05-23,2026-05-26,2026-05-29,Delivered,Late,3,1-3 Days Late,2026-05
+DEL-0112,ORD-0112,CUST-0054,Newcastle Regional,regional,2026-05-21,2026-05-25,2026-05-29,Delivered,Late,4,4-7 Days Late,2026-05
+DEL-0112,ORD-0112,CUST-0054,Newcastle Regional,regional,2026-05-21,2026-05-25,2026-05-29,Delivered,Late,4,4-7 Days Late,2026-05
+DEL-0112,ORD-0112,CUST-0054,Newcastle Regional,regional,2026-05-21,2026-05-25,2026-05-29,Delivered,Late,4,4-7 Days Late,2026-05
+DEL-0165,ORD-0165,CUST-0099,Wollongong East,regional,2026-05-23,2026-05-26,2026-05-29,Delivered,Late,3,1-3 Days Late,2026-05
+DEL-0165,ORD-0165,CUST-0099,Wollongong East,regional,2026-05-23,2026-05-26,2026-05-29,Delivered,Late,3,1-3 Days Late,2026-05
+DEL-0112,ORD-0112,CUST-0054,Newcastle Regional,regional,2026-05-21,2026-05-25,2026-05-29,Delivered,Late,4,4-7 Days Late,2026-05
+DEL-0143,ORD-0143,CUST-0007,Newcastle Regional,regional,2026-05-23,2026-06-02,2026-05-30,Delivered - Late,On Time,0,On Time,2026-05
+DEL-0143,ORD-0143,CUST-0007,Newcastle Regional,regional,2026-05-23,2026-06-02,2026-05-30,Delivered - Late,On Time,0,On Time,2026-05
+DEL-0143,ORD-0143,CUST-0007,Newcastle Regional,regional,2026-05-23,2026-06-02,2026-05-30,Delivered - Late,On Time,0,On Time,2026-05
+DEL-0143,ORD-0143,CUST-0007,Newcastle Regional,regional,2026-05-23,2026-06-02,2026-05-30,Delivered - Late,On Time,0,On Time,2026-05
+DEL-0143,ORD-0143,CUST-0007,Newcastle Regional,regional,2026-05-23,2026-06-02,2026-05-30,Delivered - Late,On Time,0,On Time,2026-05
+DEL-0130,ORD-0130,CUST-0044,Newcastle Regional,regional,2026-05-25,2026-06-01,2026-05-31,In Transit,On Time,0,On Time,2026-05
+DEL-0046,ORD-0046,CUST-0062,Canberra Logistics,metro,2026-05-23,2026-06-01,2026-05-31,In Transit,On Time,0,On Time,2026-05
+DEL-0046,ORD-0046,CUST-0062,Canberra Logistics,metro,2026-05-23,2026-06-01,2026-05-31,In Transit,On Time,0,On Time,2026-05
+DEL-0046,ORD-0046,CUST-0062,Canberra Logistics,metro,2026-05-23,2026-06-01,2026-05-31,In Transit,On Time,0,On Time,2026-05
+DEL-0130,ORD-0130,CUST-0044,Newcastle Regional,regional,2026-05-25,2026-06-01,2026-05-31,In Transit,On Time,0,On Time,2026-05
+DEL-0130,ORD-0130,CUST-0044,Newcastle Regional,regional,2026-05-25,2026-06-01,2026-05-31,In Transit,On Time,0,On Time,2026-05
+DEL-0046,ORD-0046,CUST-0062,Canberra Logistics,metro,2026-05-23,2026-06-01,2026-05-31,In Transit,On Time,0,On Time,2026-05
+DEL-0130,ORD-0130,CUST-0044,Newcastle Regional,regional,2026-05-25,2026-06-01,2026-05-31,In Transit,On Time,0,On Time,2026-05
+DEL-0046,ORD-0046,CUST-0062,Canberra Logistics,metro,2026-05-23,2026-06-01,2026-05-31,In Transit,On Time,0,On Time,2026-05
+DEL-0130,ORD-0130,CUST-0044,Newcastle Regional,regional,2026-05-25,2026-06-01,2026-05-31,In Transit,On Time,0,On Time,2026-05
+DEL-0009,ORD-0009,CUST-0038,Mount Isa QLD,remote,2026-05-25,2026-06-02,2026-06-01,Delivered,On Time,0,On Time,2026-06
+DEL-0009,ORD-0009,CUST-0038,Mount Isa QLD,remote,2026-05-25,2026-06-02,2026-06-01,Delivered,On Time,0,On Time,2026-06
+DEL-0009,ORD-0009,CUST-0038,Mount Isa QLD,remote,2026-05-25,2026-06-02,2026-06-01,Delivered,On Time,0,On Time,2026-06
+DEL-0009,ORD-0009,CUST-0038,Mount Isa QLD,remote,2026-05-25,2026-06-02,2026-06-01,Delivered,On Time,0,On Time,2026-06
+DEL-0009,ORD-0009,CUST-0038,Mount Isa QLD,remote,2026-05-25,2026-06-02,2026-06-01,Delivered,On Time,0,On Time,2026-06
+DEL-0154,ORD-0154,CUST-0029,Perth Freight,metro,2026-05-28,2026-06-04,2026-06-02,In Transit,On Time,0,On Time,2026-06
+DEL-0011,ORD-0011,CUST-0011,Darwin Depot,regional,2026-05-24,2026-05-28,2026-06-02,Delivered - Late,Late,5,4-7 Days Late,2026-06
+DEL-0011,ORD-0011,CUST-0011,Darwin Depot,regional,2026-05-24,2026-05-28,2026-06-02,Delivered - Late,Late,5,4-7 Days Late,2026-06
+DEL-0154,ORD-0154,CUST-0029,Perth Freight,metro,2026-05-28,2026-06-04,2026-06-02,In Transit,On Time,0,On Time,2026-06
+DEL-0154,ORD-0154,CUST-0029,Perth Freight,metro,2026-05-28,2026-06-04,2026-06-02,In Transit,On Time,0,On Time,2026-06
+DEL-0011,ORD-0011,CUST-0011,Darwin Depot,regional,2026-05-24,2026-05-28,2026-06-02,Delivered - Late,Late,5,4-7 Days Late,2026-06
+DEL-0011,ORD-0011,CUST-0011,Darwin Depot,regional,2026-05-24,2026-05-28,2026-06-02,Delivered - Late,Late,5,4-7 Days Late,2026-06
+DEL-0154,ORD-0154,CUST-0029,Perth Freight,metro,2026-05-28,2026-06-04,2026-06-02,In Transit,On Time,0,On Time,2026-06
+DEL-0154,ORD-0154,CUST-0029,Perth Freight,metro,2026-05-28,2026-06-04,2026-06-02,In Transit,On Time,0,On Time,2026-06
+DEL-0011,ORD-0011,CUST-0011,Darwin Depot,regional,2026-05-24,2026-05-28,2026-06-02,Delivered - Late,Late,5,4-7 Days Late,2026-06
+DEL-0092,ORD-0092,CUST-0019,Sydney Metro,metro,2026-05-26,2026-05-30,2026-06-03,Delivered,Late,4,4-7 Days Late,2026-06
+DEL-0092,ORD-0092,CUST-0019,Sydney Metro,metro,2026-05-26,2026-05-30,2026-06-03,Delivered,Late,4,4-7 Days Late,2026-06
+DEL-0092,ORD-0092,CUST-0019,Sydney Metro,metro,2026-05-26,2026-05-30,2026-06-03,Delivered,Late,4,4-7 Days Late,2026-06
+DEL-0092,ORD-0092,CUST-0019,Sydney Metro,metro,2026-05-26,2026-05-30,2026-06-03,Delivered,Late,4,4-7 Days Late,2026-06
+DEL-0092,ORD-0092,CUST-0019,Sydney Metro,metro,2026-05-26,2026-05-30,2026-06-03,Delivered,Late,4,4-7 Days Late,2026-06
+DEL-0052,ORD-0052,CUST-0052,Adelaide Central,metro,2026-05-26,2026-06-01,2026-06-04,Delivered,Late,3,1-3 Days Late,2026-06
+DEL-0052,ORD-0052,CUST-0052,Adelaide Central,metro,2026-05-26,2026-06-01,2026-06-04,Delivered,Late,3,1-3 Days Late,2026-06
+DEL-0108,ORD-0108,CUST-0069,Sydney Metro,metro,2026-05-28,2026-06-06,2026-06-04,Delivered,On Time,0,On Time,2026-06
+DEL-0108,ORD-0108,CUST-0069,Sydney Metro,metro,2026-05-28,2026-06-06,2026-06-04,Delivered,On Time,0,On Time,2026-06
+DEL-0052,ORD-0052,CUST-0052,Adelaide Central,metro,2026-05-26,2026-06-01,2026-06-04,Delivered,Late,3,1-3 Days Late,2026-06
+DEL-0052,ORD-0052,CUST-0052,Adelaide Central,metro,2026-05-26,2026-06-01,2026-06-04,Delivered,Late,3,1-3 Days Late,2026-06
+DEL-0108,ORD-0108,CUST-0069,Sydney Metro,metro,2026-05-28,2026-06-06,2026-06-04,Delivered,On Time,0,On Time,2026-06
+DEL-0108,ORD-0108,CUST-0069,Sydney Metro,metro,2026-05-28,2026-06-06,2026-06-04,Delivered,On Time,0,On Time,2026-06
+DEL-0052,ORD-0052,CUST-0052,Adelaide Central,metro,2026-05-26,2026-06-01,2026-06-04,Delivered,Late,3,1-3 Days Late,2026-06
+DEL-0108,ORD-0108,CUST-0069,Sydney Metro,metro,2026-05-28,2026-06-06,2026-06-04,Delivered,On Time,0,On Time,2026-06
+DEL-0198,ORD-0198,CUST-0088,Melbourne Central,metro,2026-05-28,2026-06-07,2026-06-06,Delivered,On Time,0,On Time,2026-06
+DEL-0198,ORD-0198,CUST-0088,Melbourne Central,metro,2026-05-28,2026-06-07,2026-06-06,Delivered,On Time,0,On Time,2026-06
+DEL-0198,ORD-0198,CUST-0088,Melbourne Central,metro,2026-05-28,2026-06-07,2026-06-06,Delivered,On Time,0,On Time,2026-06
+DEL-0198,ORD-0198,CUST-0088,Melbourne Central,metro,2026-05-28,2026-06-07,2026-06-06,Delivered,On Time,0,On Time,2026-06
+DEL-0198,ORD-0198,CUST-0088,Melbourne Central,metro,2026-05-28,2026-06-07,2026-06-06,Delivered,On Time,0,On Time,2026-06
+DEL-0193,ORD-0193,CUST-0002,Bendigo Central,regional,2026-05-27,2026-06-03,2026-06-07,Delivered - Late,Late,4,4-7 Days Late,2026-06
+DEL-0193,ORD-0193,CUST-0002,Bendigo Central,regional,2026-05-27,2026-06-03,2026-06-07,Delivered - Late,Late,4,4-7 Days Late,2026-06
+DEL-0193,ORD-0193,CUST-0002,Bendigo Central,regional,2026-05-27,2026-06-03,2026-06-07,Delivered - Late,Late,4,4-7 Days Late,2026-06
+DEL-0193,ORD-0193,CUST-0002,Bendigo Central,regional,2026-05-27,2026-06-03,2026-06-07,Delivered - Late,Late,4,4-7 Days Late,2026-06
+DEL-0193,ORD-0193,CUST-0002,Bendigo Central,regional,2026-05-27,2026-06-03,2026-06-07,Delivered - Late,Late,4,4-7 Days Late,2026-06
+DEL-0175,ORD-0175,CUST-0054,Cairns Far North,regional,2026-05-30,2026-06-06,2026-06-08,Delivered,Late,2,1-3 Days Late,2026-06
+DEL-0175,ORD-0175,CUST-0054,Cairns Far North,regional,2026-05-30,2026-06-06,2026-06-08,Delivered,Late,2,1-3 Days Late,2026-06
+DEL-0175,ORD-0175,CUST-0054,Cairns Far North,regional,2026-05-30,2026-06-06,2026-06-08,Delivered,Late,2,1-3 Days Late,2026-06
+DEL-0175,ORD-0175,CUST-0054,Cairns Far North,regional,2026-05-30,2026-06-06,2026-06-08,Delivered,Late,2,1-3 Days Late,2026-06
+DEL-0175,ORD-0175,CUST-0054,Cairns Far North,regional,2026-05-30,2026-06-06,2026-06-08,Delivered,Late,2,1-3 Days Late,2026-06

@@ -1,0 +1,69 @@
+depot_name,region,year_month,total_deliveries,on_time,late,on_time_rate_pct
+Adelaide Central,metro,2026-03,20,20,0,100.0
+Brisbane Hub,metro,2026-03,20,20,0,100.0
+Canberra Logistics,metro,2026-03,10,10,0,100.0
+Hobart Terminal,metro,2026-03,10,10,0,100.0
+Melbourne Central,metro,2026-03,10,5,5,50.0
+Perth Freight,metro,2026-03,15,15,0,100.0
+Sydney Metro,metro,2026-03,10,10,0,100.0
+Albury Wodonga,regional,2026-03,20,0,20,0.0
+Bendigo Central,regional,2026-03,30,15,15,50.0
+Cairns Far North,regional,2026-03,15,15,0,100.0
+Darwin Depot,regional,2026-03,20,15,5,75.0
+Geelong South West,regional,2026-03,15,15,0,100.0
+Mackay North,regional,2026-03,10,5,5,50.0
+Newcastle Regional,regional,2026-03,30,10,20,33.3
+Townsville North,regional,2026-03,30,30,0,100.0
+Wollongong East,regional,2026-03,5,5,0,100.0
+Alice Springs,remote,2026-03,15,10,5,66.7
+Broome North West,remote,2026-03,20,15,5,75.0
+Kalgoorlie West,remote,2026-03,10,10,0,100.0
+Mount Isa QLD,remote,2026-03,5,0,5,0.0
+Adelaide Central,metro,2026-04,15,15,0,100.0
+Brisbane Hub,metro,2026-04,10,5,5,50.0
+Canberra Logistics,metro,2026-04,5,5,0,100.0
+Hobart Terminal,metro,2026-04,15,15,0,100.0
+Melbourne Central,metro,2026-04,20,10,10,50.0
+Perth Freight,metro,2026-04,20,5,15,25.0
+Sydney Metro,metro,2026-04,5,0,5,0.0
+Albury Wodonga,regional,2026-04,10,0,10,0.0
+Bendigo Central,regional,2026-04,25,25,0,100.0
+Cairns Far North,regional,2026-04,15,5,10,33.3
+Darwin Depot,regional,2026-04,15,0,15,0.0
+Geelong South West,regional,2026-04,10,10,0,100.0
+Mackay North,regional,2026-04,10,5,5,50.0
+Newcastle Regional,regional,2026-04,15,10,5,66.7
+Townsville North,regional,2026-04,15,15,0,100.0
+Wollongong East,regional,2026-04,15,10,5,66.7
+Alice Springs,remote,2026-04,5,5,0,100.0
+Broome North West,remote,2026-04,15,10,5,66.7
+Kalgoorlie West,remote,2026-04,15,10,5,66.7
+Mount Isa QLD,remote,2026-04,25,15,10,60.0
+Adelaide Central,metro,2026-05,15,5,10,33.3
+Brisbane Hub,metro,2026-05,20,20,0,100.0
+Canberra Logistics,metro,2026-05,15,5,10,33.3
+Hobart Terminal,metro,2026-05,20,5,15,25.0
+Melbourne Central,metro,2026-05,10,5,5,50.0
+Perth Freight,metro,2026-05,25,10,15,40.0
+Sydney Metro,metro,2026-05,20,15,5,75.0
+Albury Wodonga,regional,2026-05,15,15,0,100.0
+Bendigo Central,regional,2026-05,10,0,10,0.0
+Cairns Far North,regional,2026-05,15,10,5,66.7
+Darwin Depot,regional,2026-05,15,10,5,66.7
+Geelong South West,regional,2026-05,5,5,0,100.0
+Mackay North,regional,2026-05,20,20,0,100.0
+Newcastle Regional,regional,2026-05,45,25,20,55.6
+Townsville North,regional,2026-05,20,15,5,75.0
+Wollongong East,regional,2026-05,20,5,15,25.0
+Alice Springs,remote,2026-05,20,5,15,25.0
+Broome North West,remote,2026-05,15,10,5,66.7
+Kalgoorlie West,remote,2026-05,10,10,0,100.0
+Mount Isa QLD,remote,2026-05,20,15,5,75.0
+Adelaide Central,metro,2026-06,5,0,5,0.0
+Melbourne Central,metro,2026-06,5,5,0,100.0
+Perth Freight,metro,2026-06,5,5,0,100.0
+Sydney Metro,metro,2026-06,10,5,5,50.0
+Bendigo Central,regional,2026-06,5,0,5,0.0
+Cairns Far North,regional,2026-06,5,0,5,0.0
+Darwin Depot,regional,2026-06,5,0,5,0.0
+Mount Isa QLD,remote,2026-06,5,5,0,100.0
